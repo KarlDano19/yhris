@@ -131,7 +131,7 @@ const YearEndAnnualizationArticle = () => {
                 <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: "0.9rem", color: "#374151" }}>
                   <li>Last December 2026 payroll: run the annualization</li>
                   <li>January 25, 2027: refund any over-withheld tax</li>
-                  <li>January 31, 2027 (a Sunday, so the next working day): BIR Form 2316 to employees; BIR Form 1604-C with alphalist to the BIR</li>
+                  <li>January 31, 2027 (a Sunday, so the next working day): <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>BIR Form 2316</Link> to employees; BIR Form 1604-C with alphalist to the BIR</li>
                   <li>February 28, 2027 (a Sunday, so the next working day): signed 2316 copies and the substituted filing list to the BIR</li>
                 </ul>
               </div>
@@ -317,6 +317,11 @@ const YearEndAnnualizationArticle = () => {
                 <li>
                   <Link href="/blog/bir-form-1604-c-alphalist-2026-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     BIR Form 1604-C and the Alphalist: January 2027 Filing Checklist →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/bir-form-2316-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    BIR Form 2316 for 2026: What Employers Must Issue and File →
                   </Link>
                 </li>
               </ul>

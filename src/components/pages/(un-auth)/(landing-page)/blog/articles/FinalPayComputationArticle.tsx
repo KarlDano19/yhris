@@ -253,6 +253,11 @@ const FinalPayComputationArticle = () => {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/blog/bir-form-2316-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    BIR Form 2316 for 2026: What Employers Must Issue and File →
+                  </Link>
+                </li>
+                <li>
                   <Link href="/blog/employee-offboarding-checklist-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     Employee Offboarding Checklist: From Resignation to Final Pay →
                   </Link>

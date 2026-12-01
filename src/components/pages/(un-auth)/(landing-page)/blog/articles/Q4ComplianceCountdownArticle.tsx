@@ -198,7 +198,7 @@ const Q4ComplianceCountdownArticle = () => {
                 ]}
               />
               <p style={{ fontSize: "0.85rem", color: "#6b7280", marginBottom: "2.5rem" }}>
-                Older guides still quote a 3% SSS penalty or a digit-based SSS schedule; both are outdated. The current sss.gov.ph rule is the last day of the following month. For what paying late actually costs, see our <Link href="/blog/sss-philhealth-pagibig-late-remittance-penalties" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>late remittance penalties guide</Link>.
+                Older guides still quote a 3% SSS penalty or a digit-based SSS schedule; both are outdated. The current sss.gov.ph rule is the last day of the following month. For what paying late actually costs, see our <Link href="/blog/sss-philhealth-pagibig-late-remittance-penalties" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>late remittance penalties guide</Link>. The current Pag-IBIG rate, cap and due dates are in our <Link href="/blog/pagibig-contribution-table-2026-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>Pag-IBIG contribution table</Link>.
               </p>
 
               {/* H2: Annualization */}
@@ -221,7 +221,7 @@ const Q4ComplianceCountdownArticle = () => {
                 ]}
               />
               <p style={{ fontSize: "0.85rem", color: "#6b7280", marginBottom: "2.5rem" }}>
-                The BIR and DOLE sometimes extend these deadlines by circular. Check their advisories in January.
+                The BIR and DOLE sometimes extend these deadlines by circular. Check their advisories in January. For what each form involves, see our <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>BIR Form 2316 guide</Link> and <Link href="/blog/bir-form-1604-c-alphalist-2026-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>1604-C and alphalist checklist</Link>.
               </p>
 
               {/* H2: Checklist */}
@@ -290,6 +290,16 @@ const Q4ComplianceCountdownArticle = () => {
                 <li>
                   <Link href="/blog/sss-contribution-table-2026-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     2026 SSS, PhilHealth, and Pag-IBIG Contribution Rates →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/bir-form-2316-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    BIR Form 2316 for 2026: What Employers Must Issue and File →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/pagibig-contribution-table-2026-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Pag-IBIG Contribution Table 2026: Rate, ₱10,000 Cap and Employer Share →
                   </Link>
                 </li>
                 <li>

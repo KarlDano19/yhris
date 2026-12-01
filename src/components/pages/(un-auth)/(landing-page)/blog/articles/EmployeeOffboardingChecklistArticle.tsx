@@ -116,7 +116,7 @@ const EmployeeOffboardingChecklistArticle = () => {
                 </table>
               </div>
               <p style={{ marginBottom: "2.5rem" }}>
-                Final pay is usually the last payment of compensation, so for most exits the Form 2316 is due the day final pay is released. Plan the year-to-date tax computation before that date, not after it.
+                Final pay is usually the last payment of compensation, so for most exits the <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>Form 2316</Link> is due the day final pay is released. Plan the year-to-date tax computation before that date, not after it.
               </p>
 
               {/* H2: Checklist */}
@@ -290,6 +290,11 @@ const EmployeeOffboardingChecklistArticle = () => {
                 <li>
                   <Link href="/blog/employee-201-file-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     What Belongs in an Employee 201 File, and How Long to Keep It →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/bir-form-2316-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    BIR Form 2316 for 2026: What Employers Must Issue and File →
                   </Link>
                 </li>
                 <li>

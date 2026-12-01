@@ -331,6 +331,11 @@ const LateRemittancePenaltiesArticle = () => {
                     PhilHealth Contribution Table 2026: Rate, Floor and Ceiling →
                   </Link>
                 </li>
+                <li>
+                  <Link href="/blog/pagibig-contribution-table-2026-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Pag-IBIG Contribution Table 2026: Rate, ₱10,000 Cap and Employer Share →
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>

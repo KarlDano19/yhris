@@ -143,7 +143,7 @@ const NewHireOnboardingChecklistArticle = () => {
                 <li style={{ marginBottom: "0.75rem" }}><strong style={{ color: "#111827" }}>Report the hire to PhilHealth</strong> with Form ER2, within 30 days from the employee&apos;s assumption of work.<Tag required /></li>
                 <li style={{ marginBottom: "0.75rem" }}><strong style={{ color: "#111827" }}>Enroll the employee in Pag-IBIG</strong> using the Member&apos;s Data Form if the employee has no MID number.<Tag required /></li>
                 <li style={{ marginBottom: "0.75rem" }}><strong style={{ color: "#111827" }}>File BIR Form 1902</strong> within 10 days of employment, only if the employee has no TIN.<Tag required /></li>
-                <li style={{ marginBottom: "0.75rem" }}><strong style={{ color: "#111827" }}>Collect the previous employer&apos;s BIR Form 2316</strong> from anyone hired mid-year.<Tag required /></li>
+                <li style={{ marginBottom: "0.75rem" }}><strong style={{ color: "#111827" }}>Collect the previous employer&apos;s <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>BIR Form 2316</Link></strong> from anyone hired mid-year.<Tag required /></li>
               </ol>
 
               <h3 style={h3}>In the first month</h3>
