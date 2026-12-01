@@ -131,8 +131,8 @@ const YearEndAnnualizationArticle = () => {
                 <ul style={{ margin: 0, paddingLeft: "1.25rem", fontSize: "0.9rem", color: "#374151" }}>
                   <li>Last December 2026 payroll: run the annualization</li>
                   <li>January 25, 2027: refund any over-withheld tax</li>
-                  <li>January 31, 2027 (a Sunday, so the next working day): <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>BIR Form 2316</Link> to employees; BIR Form 1604-C with alphalist to the BIR</li>
-                  <li>February 28, 2027 (a Sunday, so the next working day): signed 2316 copies and the substituted filing list to the BIR</li>
+                  <li>January 31, 2027 (a Sunday): <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>BIR Form 2316</Link> to employees (aim for Friday, January 29); BIR Form 1604-C with alphalist to the BIR (Monday, February 1 under the BIR weekend rule)</li>
+                  <li>February 28, 2027 (a Sunday): signed 2316 copies and the substituted filing list to the BIR (aim for Friday, February 26)</li>
                 </ul>
               </div>
 
@@ -235,9 +235,9 @@ const YearEndAnnualizationArticle = () => {
               <Table
                 head={["Filing", "What it is", "Deadline (2026 tax year)"]}
                 rows={[
-                  ["BIR Form 2316", "Certificate of compensation and tax withheld, signed by employer and employee", "To employees by January 31, 2027 (Sunday, so the next working day), or with the last pay for leavers"],
-                  ["BIR Form 1604-C with alphalist", "Annual information return of tax withheld on compensation", "January 31, 2027 (Sunday, so the next working day)"],
-                  ["2316 copies and substituted filing list", "Signed duplicate 2316s and the certified list of employees qualified for substituted filing", "February 28, 2027 (Sunday, so the next working day)"],
+                  ["BIR Form 2316", "Certificate of compensation and tax withheld, signed by employer and employee", "To employees by January 31, 2027 (Sunday; aim for Friday, January 29), or with the last pay for leavers"],
+                  ["BIR Form 1604-C with alphalist", "Annual information return of tax withheld on compensation", "January 31, 2027 (Sunday; Monday, February 1 under the BIR weekend rule)"],
+                  ["2316 copies and substituted filing list", "Signed duplicate 2316s and the certified list of employees qualified for substituted filing", "February 28, 2027 (Sunday; aim for Friday, February 26)"],
                   ["BIR Form 1601-C for December", "Monthly remittance of tax withheld, including the December adjustment", "January 15, 2027 for manual filers; eFPS by group schedule"],
                 ]}
               />

@@ -33,7 +33,7 @@ const Bir1604CAlphalistArticle = () => {
                 BIR Form 1604-C and the Alphalist: Your January 2027 Filing Checklist
               </h1>
               <p className="text-gray-500 text-lg leading-relaxed mb-8">
-                BIR Form 1604-C is the Annual Information Return of Income Taxes Withheld on Compensation, and the alphalist of employees is its attachment. For compensation paid in 2026, both are due on or before January 31, 2027. That date is a Sunday, so plan to submit by Friday, January 29. Missing the alphalist costs ₱1,000 for each failure, up to ₱25,000 a year.
+                BIR Form 1604-C is the Annual Information Return of Income Taxes Withheld on Compensation, and the alphalist of employees is its attachment. For compensation paid in 2026, both are due on or before January 31, 2027. That date is a Sunday and the BIR&apos;s weekend rule moves it to Monday, February 1, but plan to submit by Friday, January 29. Missing the alphalist costs ₱1,000 for each failure, up to ₱25,000 a year.
               </p>
               <div className="flex items-center gap-4 text-sm text-gray-400" style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "1.5rem" }}>
                 <span>By YAHSHUA HRIS Team</span>
@@ -67,7 +67,7 @@ const Bir1604CAlphalistArticle = () => {
               {/* Verification callout */}
               <div style={{ background: "rgba(255,193,7,0.06)", border: "1px solid rgba(255,193,7,0.25)", borderRadius: "12px", padding: "1.25rem 1.5rem", marginBottom: "2.5rem" }}>
                 <p style={{ margin: 0, fontSize: "0.9rem", color: "#374151" }}>
-                  <strong style={{ color: "hsl(38, 92%, 38%)" }}>Last verified: November 18, 2026.</strong> The dates here follow the standing deadlines in the Tax Code and Revenue Memorandum Circular No. 55-2026, issued May 26, 2026. Check the BIR website for the current alphalist module and any advisory before you file.
+                  <strong style={{ color: "hsl(38, 92%, 38%)" }}>Last verified: December 1, 2026.</strong> The dates here follow the standing deadlines in the Tax Code, Revenue Memorandum Circular No. 55-2026, issued May 26, 2026, and the weekend rule in Revenue Memorandum Circular No. 65-2016. Check the BIR website for the current alphalist module and any advisory before you file.
                 </p>
               </div>
 
@@ -110,7 +110,7 @@ const Bir1604CAlphalistArticle = () => {
               {/* H2: When */}
               <h2 style={h2}>When Is the BIR Form 1604-C Due for 2026?</h2>
               <p style={{ marginBottom: "1rem" }}>
-                On or before <strong style={{ color: "#111827" }}>January 31, 2027</strong>. That is a Sunday. Grant Thornton&apos;s FY2026 tax calendar lists deadlines that land on a weekend as the last day for filing, e-filing and e-payment, for example Saturday, October 31, 2026. Treat Sunday, January 31 as the last possible day and aim for Friday, January 29, so a portal problem or a validation error does not decide the deadline for you.
+                On or before <strong style={{ color: "#111827" }}>January 31, 2027</strong>. That is a Sunday. Revenue Memorandum Circular No. 65-2016 says a return due on a Saturday, Sunday or holiday moves to the next business day, so the filing date is Monday, February 1, 2027. Firm calendars differ in practice: for the same deadline in 2026, which fell on a Saturday, PwC Philippines showed Monday, February 2, while Grant Thornton&apos;s calendar showed the Saturday as the last day to e-file. Aim for Friday, January 29, so a portal problem or a validation error does not decide the deadline for you.
               </p>
               <p style={{ marginBottom: "1.5rem" }}>
                 A sensible working timeline:
@@ -128,7 +128,7 @@ const Bir1604CAlphalistArticle = () => {
                       { w: "December 2026 payroll", t: "Annualize withholding tax in the last payroll of the year, or in the last month of employment" },
                       { w: "Early January 2027", t: "Reconcile the 12 monthly BIR Form 1601-C returns with the payroll register and build the alphalist" },
                       { w: "By January 29, 2027", t: "Validate the file with the BIR module and submit the return and alphalist" },
-                      { w: "By January 31, 2027", t: "Legal deadline. Give each employee a BIR Form 2316, or earlier on the last payment of wages" },
+                      { w: "By January 31, 2027", t: "Give each employee a BIR Form 2316, or earlier on the last payment of wages. The 1604-C itself is legally due Monday, February 1, under the weekend rule" },
                     ].map((row, i) => (
                       <tr key={row.w} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
                         <td style={{ padding: "0.75rem 1rem", color: "#111827", fontWeight: "500" }}>{row.w}</td>
@@ -229,7 +229,7 @@ const Bir1604CAlphalistArticle = () => {
                   <a href="https://www.pwc.com/ph/en/tax/tax-publications/taxwise-or-otherwise/2026/rmc-no-55-2026-every-tax-return-has-a-story.html" target="_blank" rel="noopener noreferrer">PwC Philippines, RMC No. 55-2026</a>;{" "}
                   <a href="https://bir-cdn.bir.gov.ph/local/pdf/1604C%20Alphalist%20Format%20-%20final.pdf" target="_blank" rel="noopener noreferrer">BIR 1604-C alphalist format</a>;{" "}
                   <a href="https://www.grantthornton.com.ph/contentassets/92857c319d754f769858c999d2d00c04/tax-calendar-2026.pdf" target="_blank" rel="noopener noreferrer">Grant Thornton tax calendar FY2026</a>;{" "}
-                  <a href="https://www.grantthornton.com.ph/alerts-and-publications/technical-alerts/tax-alert/2023/availability-of-the-revised-format-for-alphalist-of-employees" target="_blank" rel="noopener noreferrer">Grant Thornton on RMC No. 160-2022</a>; Section 250 of the National Internal Revenue Code. Verified November 18, 2026. This article does not constitute legal or tax advice.
+                  <a href="https://www.grantthornton.com.ph/alerts-and-publications/technical-alerts/tax-alert/2023/availability-of-the-revised-format-for-alphalist-of-employees" target="_blank" rel="noopener noreferrer">Grant Thornton on RMC No. 160-2022</a>; <a href="https://www.grantthornton.com.ph/alerts-and-publications/technical-alerts/tax-alert/2016/deadlines-for-filing-returns-and-tax-payments/" target="_blank" rel="noopener noreferrer">Grant Thornton on RMC No. 65-2016</a>; <a href="https://www.pwc.com/ph/en/client-accounting-services/2026-tax-calendar/2026-february-tax-calendar.html" target="_blank" rel="noopener noreferrer">PwC Philippines tax calendar, February 2026</a>; Section 250 of the National Internal Revenue Code. Verified December 1, 2026. This article does not constitute legal or tax advice.
                 </p>
               </div>
 

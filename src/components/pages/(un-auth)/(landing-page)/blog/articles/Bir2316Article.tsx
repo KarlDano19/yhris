@@ -67,7 +67,7 @@ const Bir2316Article = () => {
               {/* Verification callout */}
               <div style={{ background: "rgba(255,193,7,0.06)", border: "1px solid rgba(255,193,7,0.25)", borderRadius: "12px", padding: "1.25rem 1.5rem", marginBottom: "2.5rem" }}>
                 <p style={{ margin: 0, fontSize: "0.9rem", color: "#374151" }}>
-                  <strong style={{ color: "hsl(38, 92%, 38%)" }}>Last verified: November 25, 2026.</strong> The rules here come from Revenue Regulations No. 11-2018, Revenue Memorandum Circular No. 29-2024 and Section 250 of the Tax Code, all read on the BIR&apos;s own site or in the statute. Submission details differ slightly between Revenue District Offices, so confirm the package your RDO expects before you file.
+                  <strong style={{ color: "hsl(38, 92%, 38%)" }}>Last verified: December 1, 2026.</strong> The rules here come from Revenue Regulations No. 11-2018, Revenue Memorandum Circulars No. 29-2024 and No. 65-2016, and Section 250 of the Tax Code, all read on the BIR&apos;s own site or in the statute. Submission details differ slightly between Revenue District Offices, so confirm the package your RDO expects before you file.
                 </p>
               </div>
 
@@ -100,7 +100,7 @@ const Bir2316Article = () => {
                       { w: "Employee still employed on December 31", d: "On or before January 31, 2027 (Sunday)", p: "Friday, January 29, 2027" },
                       { w: "Employee whose employment ends during 2026 or 2027", d: "The day the last payment of compensation is made", p: "Release with final pay" },
                       { w: "BIR copy, for employees under substituted filing", d: "Not later than February 28, 2027 (Sunday)", p: "Friday, February 26, 2027" },
-                      { w: "Annual return and alphalist (BIR Form 1604-C)", d: "On or before January 31, 2027", p: "Friday, January 29, 2027" },
+                      { w: "Annual return and alphalist (BIR Form 1604-C)", d: "On or before January 31, 2027 (Sunday; Monday, February 1 under the weekend rule)", p: "Friday, January 29, 2027" },
                     ].map((row, i) => (
                       <tr key={row.w} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
                         <td style={{ padding: "0.75rem 1rem", color: "#111827", fontWeight: "500" }}>{row.w}</td>
@@ -112,7 +112,7 @@ const Bir2316Article = () => {
                 </table>
               </div>
               <p style={{ marginBottom: "1rem" }}>
-                Both January 31 and February 28, 2027 land on a Sunday. The Plan for column is our own advice, not a BIR rule: aim for the last working day before, so a printer, a signature chase or a portal problem does not decide the deadline for you.
+                Both January 31 and February 28, 2027 land on a Sunday. Revenue Memorandum Circular No. 65-2016 says a return or payment due on a Saturday, Sunday or holiday moves to the next business day, so the 1604-C and alphalist are due Monday, February 1, 2027. The circular is about returns and payments. It does not mention giving employees their 2316 or submitting the BIR copy, and we found no BIR issuance that applies it to them. Some firm calendars roll both dates forward anyway (Vialto Partners shows February 2 and March 2, 2026 for the 2025 forms), and others advise the last working day before. The Plan for column is our own advice: finish on the last working day before, so a printer, a signature chase or a portal problem does not decide the deadline for you.
               </p>
               <p style={{ marginBottom: "2.5rem" }}>
                 The BIR has moved the BIR copy deadline before. Revenue Memorandum Circular No. 29-2024 pushed it from February 28 to March 31, 2024. That was a one-off extension, and Revenue District Offices announced February 28, 2026 for the 2025 forms. Do not plan around an extension.
@@ -242,7 +242,7 @@ const Bir2316Article = () => {
                   <a href="https://bir-cdn.bir.gov.ph/local/pdf/2316%20Sep%202021%20ENCS_Final_corrected.pdf" target="_blank" rel="noopener noreferrer">BIR Form 2316 (September 2021 ENCS)</a>;{" "}
                   <a href="https://www.pwc.com/ph/en/tax/tax-publications/taxwise-or-otherwise/2021/bir-form-2316-substituted-filing-and-e-signatures.html" target="_blank" rel="noopener noreferrer">PwC Philippines on BIR Form 2316</a>;{" "}
                   <a href="https://www.ocamposuralvo.com/updates/implementing-section-45-of-the-ease-of-paying-taxes-act-on-reduced-interest-and-penalty-ra.html" target="_blank" rel="noopener noreferrer">Ocampo and Suralvo on RR No. 6-2024</a>;{" "}
-                  <a href="https://www.lawphil.net/statutes/repacts/ra2024/ra_11976_2024.html" target="_blank" rel="noopener noreferrer">Republic Act No. 11976</a>; Section 250 of the National Internal Revenue Code. Verified November 25, 2026. This article does not constitute legal or tax advice.
+                  <a href="https://www.lawphil.net/statutes/repacts/ra2024/ra_11976_2024.html" target="_blank" rel="noopener noreferrer">Republic Act No. 11976</a>; <a href="https://www.grantthornton.com.ph/alerts-and-publications/technical-alerts/tax-alert/2016/deadlines-for-filing-returns-and-tax-payments/" target="_blank" rel="noopener noreferrer">Grant Thornton on RMC No. 65-2016</a>; <a href="https://vialtopartners.com/regional-alerts/philippines-employment-tax-2025-year-end-reminders-on-employment-and-individual-taxes" target="_blank" rel="noopener noreferrer">Vialto Partners year-end reminders</a>; Section 250 of the National Internal Revenue Code. Verified December 1, 2026. This article does not constitute legal or tax advice.
                 </p>
               </div>
 

@@ -27,7 +27,7 @@ export const q4CountdownFaqs = [
   },
   {
     q: "When do employers give BIR Form 2316 to employees?",
-    a: "By January 31 of the following year, or on the last pay for employees who leave earlier. January 31, 2027 is a Sunday, so the practical deadline is the next working day. Signed copies go to the BIR by February 28, which in 2027 also falls on a Sunday.",
+    a: "By January 31 of the following year, or on the last pay for employees who leave earlier. January 31, 2027 is a Sunday. The BIR's weekend rule moves returns to the next business day, but we found no BIR issuance applying it to giving employees their 2316, so hand them out by Friday, January 29. Signed copies go to the BIR by February 28, which in 2027 also falls on a Sunday, so aim for Friday, February 26.",
   },
   {
     q: "When are SSS contributions due?",
@@ -215,9 +215,9 @@ const Q4ComplianceCountdownArticle = () => {
                   ["Jan 15, 2027", "13th Month Pay Compliance Report at reports.dole.gov.ph (expected date; it was January 15 in 2026); BIR Form 1601-C for December (manual filers)"],
                   ["Jan 11 to 20, 2027", "PhilHealth premiums for December; eFPS filing and payment of the December 1601-C"],
                   ["Jan 25, 2027", "Refunds of over-withheld tax from the annualization"],
-                  ["Jan 31, 2027 (Sun)", "BIR Form 2316 to employees and BIR Form 1604-C with alphalist; next working day applies"],
+                  ["Jan 31, 2027 (Sun)", "BIR Form 2316 to employees (aim for Friday, Jan 29) and BIR Form 1604-C with alphalist (Monday, Feb 1 under the BIR weekend rule)"],
                   ["Jan 31, 2027 (Sun)", "SSS contributions for December; next working day applies"],
-                  ["Feb 28, 2027 (Sun)", "Signed 2316 copies to the BIR; next working day applies"],
+                  ["Feb 28, 2027 (Sun)", "Signed 2316 copies to the BIR (aim for Friday, Feb 26)"],
                 ]}
               />
               <p style={{ fontSize: "0.85rem", color: "#6b7280", marginBottom: "2.5rem" }}>
