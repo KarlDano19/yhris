@@ -32,7 +32,7 @@ const HolidayPayComputationArticle = () => {
               <div className="flex items-center gap-4 text-sm text-gray-400" style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "1.5rem" }}>
                 <span>By YAHSHUA HRIS Team</span>
                 <span>·</span>
-                <span>June 2026</span>
+                <span>Updated December 1, 2026</span>
                 <span>·</span>
                 <span>6 min read</span>
               </div>
@@ -58,6 +58,13 @@ const HolidayPayComputationArticle = () => {
           <div className="lp-section-container max-w-3xl mx-auto">
             <div className="prose prose-lg max-w-none" style={{ color: "#374151", lineHeight: "1.8" }}>
 
+              {/* Verification callout */}
+              <div style={{ background: "rgba(255,193,7,0.06)", border: "1px solid rgba(255,193,7,0.25)", borderRadius: "12px", padding: "1.25rem 1.5rem", marginBottom: "2.5rem" }}>
+                <p style={{ margin: 0, fontSize: "0.9rem", color: "#374151" }}>
+                  <strong style={{ color: "hsl(38, 92%, 38%)" }}>Last verified: December 1, 2026.</strong> The December 2026 dates come from Proclamation No. 1006, series of 2025, and the pay rules from DOLE Labor Advisory No. 12, series of 2025. DOLE also issues a labor advisory for each month&apos;s holidays, so check dole.gov.ph before you close the December payroll.
+                </p>
+              </div>
+
               {/* Definition block — AEO: self-contained answer */}
               <div style={{ background: "rgba(255,193,7,0.06)", border: "1px solid rgba(255,193,7,0.25)", borderRadius: "12px", padding: "1.25rem 1.5rem", marginBottom: "2.5rem" }}>
                 <p style={{ margin: 0, fontSize: "0.9rem", color: "#374151" }}>
@@ -69,7 +76,7 @@ const HolidayPayComputationArticle = () => {
                 Under Articles 93 and 94 of the Philippine Labor Code, every covered rank-and-file employee is entitled to holiday pay on regular and special non-working holidays. The rates differ by holiday type and by whether the employee worked. Getting the multiplier wrong — even by one employee, one holiday — constitutes a wage violation that DOLE can assess back pay on with no statute of limitations waiver.
               </p>
               <p style={{ marginBottom: "2.5rem" }}>
-                This guide covers the correct rates under the Labor Code, the most common employer computation mistakes, and what compliance looks like under DOLE&apos;s 2026 inspection posture.
+                This guide covers the correct rates under the Labor Code, the most common employer computation mistakes, and what compliance looks like under DOLE&apos;s 2026 inspection posture. The December 2026 calendar, with what each day pays, is below the rate tables.
               </p>
 
               {/* H2 */}
@@ -106,10 +113,10 @@ const HolidayPayComputationArticle = () => {
                   </thead>
                   <tbody>
                     {[
-                      { scenario: "Employee does NOT work", rate: "100% of daily rate (paid holiday)" },
+                      { scenario: "Employee does NOT work", rate: "100% of daily rate (paid holiday), if the employee worked or was on paid leave the day before" },
                       { scenario: "Employee WORKS on the holiday", rate: "200% of daily rate (basic pay + 100% premium)" },
                       { scenario: "Employee works on rest day that falls on a regular holiday", rate: "260% of daily rate" },
-                      { scenario: "Employee works overtime on a regular holiday", rate: "200% + 30% of hourly rate per overtime hour" },
+                      { scenario: "Employee works overtime on a regular holiday", rate: "Hourly rate x 200% x 130% for each overtime hour (260% of the hourly rate)" },
                       { scenario: "Two regular holidays fall on the same date (double holiday)", rate: "300% of daily rate" },
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
@@ -136,6 +143,7 @@ const HolidayPayComputationArticle = () => {
                       { scenario: "Employee does NOT work", rate: "No pay (no work, no pay rule applies)" },
                       { scenario: "Employee WORKS on the special holiday", rate: "130% of daily rate" },
                       { scenario: "Employee works on rest day that falls on a special holiday", rate: "150% of daily rate" },
+                      { scenario: "Employee works overtime on a special holiday", rate: "Hourly rate x 130% x 130% for each overtime hour (169% of the hourly rate)" },
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
                         <td style={{ padding: "0.75rem 1rem", color: "#374151" }}>{row.scenario}</td>
@@ -146,13 +154,98 @@ const HolidayPayComputationArticle = () => {
                 </table>
               </div>
 
+              {/* H2: December 2026 */}
+              <h2 style={{ fontSize: "1.5rem", fontWeight: "700", color: "#111827", marginTop: "3rem", marginBottom: "1rem" }}>
+                December 2026 Holidays: What Each Day Pays
+              </h2>
+              <p style={{ marginBottom: "1rem" }}>
+                Five days in December 2026 are holidays under Proclamation No. 1006, series of 2025: two regular holidays and three special non-working days. That difference decides whether an employee who stays home is paid. DOLE Labor Advisory No. 12, series of 2025, sets the pay rules for all five.
+              </p>
+              <div style={{ overflowX: "auto", marginBottom: "1.5rem" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.9rem" }}>
+                  <thead>
+                    <tr style={{ borderBottom: "1px solid rgba(0,0,0,0.1)" }}>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>Date</th>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>Holiday</th>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>Type</th>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>If not worked</th>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>If worked (first 8 hours)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      { d: "Dec 8", day: "Tuesday", h: "Feast of the Immaculate Conception of Mary", t: "Special non-working", n: "No pay, unless company policy, practice or CBA grants it", w: "130% of daily rate" },
+                      { d: "Dec 24", day: "Thursday", h: "Christmas Eve", t: "Special non-working (additional day)", n: "No pay, unless company policy, practice or CBA grants it", w: "130% of daily rate" },
+                      { d: "Dec 25", day: "Friday", h: "Christmas Day", t: "Regular holiday", n: "100% of daily rate, if the day before was worked or on paid leave", w: "200% of daily rate" },
+                      { d: "Dec 30", day: "Wednesday", h: "Rizal Day", t: "Regular holiday", n: "100% of daily rate, if the day before was worked or on paid leave", w: "200% of daily rate" },
+                      { d: "Dec 31", day: "Thursday", h: "Last Day of the Year", t: "Special non-working", n: "No pay, unless company policy, practice or CBA grants it", w: "130% of daily rate" },
+                    ].map((row, i) => (
+                      <tr key={row.d} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
+                        <td style={{ padding: "0.75rem 1rem", color: "#111827", fontWeight: "500", whiteSpace: "nowrap" }}>{row.d} ({row.day})</td>
+                        <td style={{ padding: "0.75rem 1rem", color: "#374151" }}>{row.h}</td>
+                        <td style={{ padding: "0.75rem 1rem", color: "#374151" }}>{row.t}</td>
+                        <td style={{ padding: "0.75rem 1rem", color: "#374151" }}>{row.n}</td>
+                        <td style={{ padding: "0.75rem 1rem", color: "hsl(var(--lp-primary))", fontWeight: "600" }}>{row.w}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p style={{ marginBottom: "1rem" }}>
+                Christmas Eve and the Last Day of the Year are special non-working days, not regular holidays. &quot;No work, no pay&quot; applies to them unless your company policy, practice or collective bargaining agreement grants pay. Christmas Day and Rizal Day are the two December holidays that are paid even when the employee does not work.
+              </p>
+              <p style={{ marginBottom: "2rem" }}>
+                The paid-if-unworked rule on a regular holiday has a condition: the employee must have worked or been on paid leave on the workday immediately before it. For Christmas Day, the day before is December 24. If your establishment is closed on December 24, or it is the employee&apos;s rest day, the advisory looks at the day the employee worked or was on paid leave before that. For Rizal Day, the day before is Tuesday, December 29.
+              </p>
+
+              <p style={{ fontWeight: "700", color: "#111827", marginBottom: "0.75rem" }}>Worked example: a daily rate of ₱755</p>
+              <p style={{ marginBottom: "1rem" }}>
+                ₱755 is the current{" "}
+                <Link href="/blog/ncr-minimum-wage-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>NCR minimum wage for non-agriculture workers</Link>{" "}
+                under Wage Order NCR-28, so it makes a convenient daily rate. The hourly rate is 755 divided by 8, or ₱94.375.
+              </p>
+              <div style={{ overflowX: "auto", marginBottom: "1.5rem" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.9rem" }}>
+                  <thead>
+                    <tr style={{ borderBottom: "1px solid rgba(0,0,0,0.1)" }}>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>Scenario</th>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>Computation</th>
+                      <th style={{ textAlign: "left", padding: "0.75rem 1rem", color: "#6b7280", fontWeight: "600" }}>Pay</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      { s: "Does not work on Dec 25 or Dec 30 (condition met)", c: "755 x 100%", p: "₱755.00" },
+                      { s: "Works Dec 25 or Dec 30, first 8 hours", c: "755 x 200%", p: "₱1,510.00" },
+                      { s: "Works a regular holiday that is also the rest day", c: "755 x 200% x 130%", p: "₱1,963.00" },
+                      { s: "Each overtime hour on a regular holiday", c: "(755 / 8) x 200% x 130%", p: "₱245.38" },
+                      { s: "Does not work Dec 8, 24 or 31", c: "No work, no pay", p: "₱0.00" },
+                      { s: "Works Dec 8, 24 or 31, first 8 hours", c: "755 x 130%", p: "₱981.50" },
+                      { s: "Works a special day that is also the rest day", c: "755 x 150%", p: "₱1,132.50" },
+                      { s: "Each overtime hour on a special day", c: "(755 / 8) x 130% x 130%", p: "₱159.49" },
+                    ].map((row, i) => (
+                      <tr key={row.s} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
+                        <td style={{ padding: "0.75rem 1rem", color: "#374151" }}>{row.s}</td>
+                        <td style={{ padding: "0.75rem 1rem", color: "#374151" }}>{row.c}</td>
+                        <td style={{ padding: "0.75rem 1rem", color: "hsl(var(--lp-primary))", fontWeight: "600" }}>{row.p}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p style={{ marginBottom: "2.5rem" }}>
+                Add night differential or premium pay on top where they apply, as in our{" "}
+                <Link href="/blog/night-differential-holiday-pay-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>night differential and holiday stacking guide</Link>. December 24 is also the deadline for{" "}
+                <Link href="/blog/13th-month-pay-computation-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>13th month pay</Link>, so the same payroll week carries both.
+              </p>
+
               {/* H2 */}
               <h2 style={{ fontSize: "1.5rem", fontWeight: "700", color: "#111827", marginTop: "3rem", marginBottom: "1rem" }}>
                 Most Common Holiday Pay Mistakes Philippine Employers Make
               </h2>
 
               <p style={{ marginBottom: "1rem", padding: "1rem 1.25rem", borderLeft: "3px solid rgba(255,193,7,0.5)", background: "rgba(255,193,7,0.05)", borderRadius: "0 8px 8px 0" }}>
-                <strong style={{ color: "#111827" }}>Mistake 1: Not paying non-working employees on regular holidays.</strong> On a regular holiday, employees who do not report to work are still entitled to 100% of their daily rate. "No work, no pay" applies to special non-working holidays only — not regular holidays.
+                <strong style={{ color: "#111827" }}>Mistake 1: Not paying non-working employees on regular holidays.</strong> On a regular holiday, employees who do not work are still entitled to 100% of their daily rate, as long as they worked or were on paid leave the day before. "No work, no pay" applies to special non-working holidays, not regular holidays.
               </p>
 
               <p style={{ marginBottom: "1rem", padding: "1rem 1.25rem", borderLeft: "3px solid rgba(255,193,7,0.5)", background: "rgba(255,193,7,0.05)", borderRadius: "0 8px 8px 0" }}>
@@ -239,10 +332,10 @@ const HolidayPayComputationArticle = () => {
               {/* Author / Last updated */}
               <div style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "2rem", marginTop: "2rem" }}>
                 <p style={{ color: "#9ca3af", fontSize: "0.85rem" }}>
-                  Written by <strong style={{ color: "#6b7280" }}>YAHSHUA HRIS Team</strong> · Last updated August 2026
+                  Written by <strong style={{ color: "#6b7280" }}>YAHSHUA HRIS Team</strong> · Last updated December 2026
                 </p>
                 <p style={{ color: "#d1d5db", fontSize: "0.8rem", marginTop: "0.5rem" }}>
-                  This article reflects the Philippine Labor Code and current DOLE advisories. For legal advice specific to your workplace, consult a licensed labor law practitioner or your DOLE regional office.
+                  Sources: <a href="https://bwc.dole.gov.ph/wp-content/uploads/2025/10/Labor-Advisory-No.-12-25-Payment-of-Wages-for-the-Regular-Holidays-Special-Non-Working-Days-and-Special-Working-Day-for-the-Year-2026-1.pdf" target="_blank" rel="noopener noreferrer">DOLE Labor Advisory No. 12, series of 2025</a>; <a href="https://lawphil.net/executive/proc/proc2025/proc_1006_2025.html" target="_blank" rel="noopener noreferrer">Proclamation No. 1006, series of 2025</a>. Verified December 1, 2026. This article reflects the Philippine Labor Code and current DOLE advisories. For legal advice specific to your workplace, consult a licensed labor law practitioner or your DOLE regional office.
                 </p>
               </div>
 
@@ -264,6 +357,16 @@ const HolidayPayComputationArticle = () => {
                 <li>
                   <Link href="/blog/dole-compliance-requirements-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     DOLE Compliance Requirements for Philippine Employers →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/q4-payroll-compliance-deadlines-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Your Q4 Compliance Countdown →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/ncr-minimum-wage-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    NCR Minimum Wage 2026: Wage Order NCR-28 and the ₱755 Rate →
                   </Link>
                 </li>
               </ul>

@@ -228,7 +228,7 @@ const Q4ComplianceCountdownArticle = () => {
               <h2 style={h2}>Q4 Payroll Checklist</h2>
               <ol style={{ paddingLeft: "1.5rem", marginBottom: "2.5rem" }}>
                 <li style={{ marginBottom: "0.75rem" }}>Update daily rates for branches in Central Visayas (October 14), Bicol, and BARMM (December 1).</li>
-                <li style={{ marginBottom: "0.75rem" }}>Load the November and December holidays, including NCR&apos;s November 16 to 18, into payroll and timekeeping.</li>
+                <li style={{ marginBottom: "0.75rem" }}>Load the November and December holidays, including NCR&apos;s November 16 to 18, into payroll and timekeeping (see <Link href="/blog/philippine-holiday-pay-computation-guide" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>what each December 2026 day pays</Link>).</li>
                 <li style={{ marginBottom: "0.75rem" }}>Compute 13th month pay from actual basic salary earned, using each month&apos;s real rate. Our <Link href="/blog/13th-month-pay-computation-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>13th month pay calculator</Link> handles mid-year increases.</li>
                 <li style={{ marginBottom: "0.75rem" }}>Release 13th month pay by December 24, and include prorated amounts in final pay for anyone who leaves.</li>
                 <li style={{ marginBottom: "0.75rem" }}>Run the year-end annualization in the last December payroll and schedule any refunds before January 25.</li>

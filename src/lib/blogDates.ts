@@ -4,7 +4,7 @@
 
 export const BLOG_DATES = {
   'dole-compliance-requirements-philippines': { published: '2026-06-02', modified: '2026-10-15' },
-  'philippine-holiday-pay-computation-guide': { published: '2026-06-10', modified: '2026-08-20' },
+  'philippine-holiday-pay-computation-guide': { published: '2026-06-10', modified: '2026-12-01' },
   '13th-month-pay-computation-philippines-2026': { published: '2026-09-25', modified: '2026-10-29' },
   'payroll-automation-philippines': { published: '2026-06-22', modified: '2026-06-22' },
   'philippine-compliance-hris-2026': { published: '2026-06-22', modified: '2026-06-22' },
