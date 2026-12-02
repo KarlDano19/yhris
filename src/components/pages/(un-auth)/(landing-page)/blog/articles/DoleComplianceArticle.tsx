@@ -295,6 +295,11 @@ const DoleComplianceArticle = () => {
                     </Link>
                   </li>
                   <li>
+                    <Link href="/blog/13th-month-pay-report-dole-philippines-2027" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                      13th Month Pay Report to DOLE: The January 15, 2027 Deadline →
+                    </Link>
+                  </li>
+                  <li>
                     <Link href="/blog/13th-month-pay-computation-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                       13th Month Pay Computation 2026: Formula and Calculator →
                     </Link>

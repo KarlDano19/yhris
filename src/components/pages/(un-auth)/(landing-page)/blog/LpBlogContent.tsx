@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "13th-month-pay-report-dole-philippines-2027",
+    category: "DOLE Compliance",
+    title: "13th Month Pay Report to DOLE: The January 15, 2027 Deadline and How to File It",
+    excerpt: "Pay by December 24, 2026, then file the report of compliance on reports.dole.gov.ph by January 15, 2027. The eight items it contains, the filing steps, and what happens if you skip it.",
+    date: "December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "pagibig-contribution-table-2026-philippines",
     category: "Statutory Compliance",
     image: "/blog/pagibig-contribution-table-2026-philippines.png",

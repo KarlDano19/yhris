@@ -7,7 +7,7 @@ import ScrollFadeIn from "@/components/pages/(un-auth)/(landing-page)/landing-pa
 export const q4CountdownFaqs = [
   {
     q: "When is the deadline for 13th month pay in 2026?",
-    a: "December 24, 2026. Employees who leave before then get their prorated 13th month pay with their final pay instead. Employers then file the 13th Month Pay Compliance Report with DOLE by January 15 of the following year; the 2025 report was due January 15, 2026.",
+    a: "December 24, 2026. Employees who leave before then get their prorated 13th month pay with their final pay instead. Employers then file the 13th Month Pay Compliance Report with DOLE by January 15 of the following year; DOLE Labor Advisory No. 21, Series of 2026, sets January 15, 2027 for the 2026 payments.",
   },
   {
     q: "What are the regular holidays and special days left in 2026?",
@@ -212,7 +212,7 @@ const Q4ComplianceCountdownArticle = () => {
               <Table
                 head={["Date", "What is due"]}
                 rows={[
-                  ["Jan 15, 2027", "13th Month Pay Compliance Report at reports.dole.gov.ph (expected date; it was January 15 in 2026); BIR Form 1601-C for December (manual filers)"],
+                  ["Jan 15, 2027", "13th Month Pay Compliance Report at reports.dole.gov.ph (Labor Advisory No. 21, Series of 2026); BIR Form 1601-C for December (manual filers)"],
                   ["Jan 11 to 20, 2027", "PhilHealth premiums for December; eFPS filing and payment of the December 1601-C"],
                   ["Jan 25, 2027", "Refunds of over-withheld tax from the annualization"],
                   ["Jan 31, 2027 (Sun)", "BIR Form 2316 to employees (aim for Friday, Jan 29) and BIR Form 1604-C with alphalist (Monday, Feb 1 under the BIR weekend rule)"],
@@ -221,7 +221,7 @@ const Q4ComplianceCountdownArticle = () => {
                 ]}
               />
               <p style={{ fontSize: "0.85rem", color: "#6b7280", marginBottom: "2.5rem" }}>
-                The BIR and DOLE sometimes extend these deadlines by circular. Check their advisories in January. For what each form involves, see our <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>BIR Form 2316 guide</Link> and <Link href="/blog/bir-form-1604-c-alphalist-2026-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>1604-C and alphalist checklist</Link>.
+                The BIR and DOLE sometimes extend these deadlines by circular. Check their advisories in January. For the DOLE 13th month report, see our <Link href="/blog/13th-month-pay-report-dole-philippines-2027" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>13th month pay report guide</Link>. For what each BIR form involves, see our <Link href="/blog/bir-form-2316-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>BIR Form 2316 guide</Link> and <Link href="/blog/bir-form-1604-c-alphalist-2026-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>1604-C and alphalist checklist</Link>.
               </p>
 
               {/* H2: Checklist */}
