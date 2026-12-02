@@ -125,7 +125,7 @@ const FaqPage = () => {
       question: "Does YAHSHUA offer earned wage access?",
       answer: (
         <p>
-          No, not currently. YAHSHUA HRIS and YAHSHUA One Payroll do not let employees withdraw pay they have already earned before payday. Employees can estimate what they have earned from their recorded time logs, and their pay appears in their payslip once payroll is generated. If earned wage access is a requirement, Sprout Solutions lists it through its ReadyWage product (as of September 2026). For short-term needs, employees can request a cash advance, which HR or the admin approves.
+          No, not currently. YAHSHUA HRIS and YAHSHUA One Payroll do not let employees withdraw pay they have already earned before payday. Employees can estimate what they have earned from their recorded time logs, and their pay appears in their payslip once payroll is generated. If earned wage access is a requirement, Sprout Solutions lists it through its ReadyWage product (as of December 2026). For short-term needs, employees can request a cash advance, which HR or the admin approves.
         </p>
       ),
     },

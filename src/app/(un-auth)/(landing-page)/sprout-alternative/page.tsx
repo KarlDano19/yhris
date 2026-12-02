@@ -49,7 +49,7 @@ const jsonLd = {
           "name": "What is a good alternative to Sprout HR for Philippine SMEs?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": `YAHSHUA HRIS is a Sprout HR alternative built specifically for Philippine SMEs. It uses flat pricing at ${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees with YAHSHUA One Payroll included, and includes multi-platform job posting, a pre-screened talent pool, and a guided DOLE compliance module in every plan.`
+            "text": `YAHSHUA HRIS is a Sprout HR alternative built specifically for Philippine SMEs. It uses flat pricing at ${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees with YAHSHUA One Payroll included, and includes multi-platform job posting, applicant history and candidate pools, and a guided DOLE compliance module in every plan.`
           }
         },
         {

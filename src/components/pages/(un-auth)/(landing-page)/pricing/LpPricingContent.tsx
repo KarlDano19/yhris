@@ -348,7 +348,7 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                     <ul className="space-y-3">
                       {[
                         "You need a dedicated HRIS mobile app. YAHSHUA HRIS runs in the browser and is mobile responsive. Mobile clock-in comes with YAHSHUA One Payroll through the Timekeeper mobile app.",
-                        "You need earned wage access built in. Sprout Solutions lists it through ReadyWage (September 2026). Employees can request a cash advance in YAHSHUA, which HR approves.",
+                        "You need earned wage access built in. Sprout Solutions lists it through ReadyWage (December 2026). Employees can request a cash advance in YAHSHUA, which HR approves.",
                         "You have fewer than about 90 employees and want the lowest per-employee price. GreatDay HR lists PHP 77 per employee with a 50-license minimum (November 2026).",
                       ].map((f) => (
                         <li key={f} className="flex items-start gap-3 text-sm">

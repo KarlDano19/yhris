@@ -49,7 +49,7 @@ const jsonLd = {
           "name": "What makes YAHSHUA HRIS different from other HR software in the Philippines?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": `YAHSHUA HRIS includes a guided DOLE compliance module in every plan, covering company registration, OSH reports, annual medical reports, and mandatory DOLE filings, with no add-on required. It also includes multi-platform job posting to LinkedIn, Facebook, and YAHSHUA Jobs; a pre-screened talent pool; and flat pricing at ${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees with YAHSHUA One Payroll included. Many Philippine HR platforms sell compliance and recruitment as separate modules or products and do not publish pricing.`
+            "text": `YAHSHUA HRIS includes a guided DOLE compliance module in every plan, covering company registration, OSH reports, annual medical reports, and mandatory DOLE filings, with no add-on required. It also includes multi-platform job posting to LinkedIn, Facebook, and YAHSHUA Jobs; applicant history and candidate pools; and flat pricing at ${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees with YAHSHUA One Payroll included. Many Philippine HR platforms sell compliance and recruitment as separate modules or products and do not publish pricing.`
           }
         },
         {
@@ -73,7 +73,7 @@ const jsonLd = {
           "name": "Can YAHSHUA HRIS handle hiring and recruitment?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. YAHSHUA HRIS includes multi-platform job posting across LinkedIn, Facebook, and YAHSHUA Jobs from a single dashboard. It has a centralized applicant tracking system, a pre-screened talent pool for faster hiring, and a complete hiring-to-offboarding workflow covering onboarding, training, performance, and separation. Job posting and applicant screening are included in the same plan price, not sold as a separate recruitment product."
+            "text": "Yes. YAHSHUA HRIS includes multi-platform job posting across LinkedIn, Facebook, and YAHSHUA Jobs from a single dashboard. It has a centralized applicant tracking system, applicant history and candidate pools, and a complete hiring-to-offboarding workflow covering onboarding, training, performance, and separation. Job posting and applicant screening are included in the same plan price, not sold as a separate recruitment product."
           }
         }
       ]

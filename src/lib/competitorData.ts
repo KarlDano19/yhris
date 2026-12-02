@@ -28,8 +28,8 @@ export const COMPETITORS = {
   sprout: {
     slug: "sprout",
     name: "Sprout HR",
-    lastReviewed: "September 2026",
-    pricingModel: "Custom, quote-based pricing, not published (as of Sept 2026). Only outsourced Payroll Starter bundles list prices.",
+    lastReviewed: "December 2026",
+    pricingModel: "Custom, quote-based pricing, not published (as of December 2026). Only outsourced Payroll Starter bundles list prices.",
     comparisonRows: [
       { feature: "Multi-platform job posting", yahshua: true, competitor: true },
       { feature: "DOLE compliance tools", yahshua: true, competitor: true },

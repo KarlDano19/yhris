@@ -11,17 +11,17 @@ const valueProps = [
   {
     title: "Multi-Channel Job Posting",
     body: "Post openings to LinkedIn, Facebook, and YAHSHUA Jobs from a single dashboard, then manage every application in one place, included in every plan.",
-    metric: "80% faster job posting. 3x wider reach.",
+    metric: "LinkedIn, Facebook and YAHSHUA Jobs from one dashboard. Included in every plan.",
   },
   {
     title: "Ready Talent Pool Access",
-    body: "Screen Applicants module maintains detailed applicant history and qualified candidate pools. Fill vacancies immediately with pre-screened talent.",
-    metric: "50% faster hiring. 90% vacancy fill rate.",
+    body: "Screen Applicants module maintains detailed applicant history and qualified candidate pools, so you can fill vacancies from applicants you have already reviewed.",
+    metric: "Applicant history and candidate pools in one module.",
   },
   {
     title: "Complete Hiring-to-Offboarding Automation",
     body: "Every stage of the employee lifecycle, Screen, Orient, Manage, Train, Evaluate, Separate, lives in one platform and one plan price.",
-    metric: "70% time savings. 95% process efficiency.",
+    metric: "Six stages, one plan price: Screen, Orient, Manage, Train, Evaluate, Separate.",
   },
   {
     title: "DOLE Compliance Built In",
@@ -31,12 +31,12 @@ const valueProps = [
   {
     title: "Secure Employee Records",
     body: "Organized Employee Management module with secure storage, Data Privacy compliance, and instant accessibility of all employment documents.",
-    metric: "Zero record loss. 90% faster retrieval.",
+    metric: "Employee documents in one record per employee.",
   },
   {
     title: "Performance Evaluations Included",
     body: "Custom evaluation forms, scheduled review cycles, and full performance history tracking, all included in the standard plan with no upsell required.",
-    metric: "100% evaluation accuracy. Full flexibility.",
+    metric: "Custom forms, scheduled cycles, full history. No extra module fee.",
   },
 ];
 
@@ -86,7 +86,7 @@ const CompetitorsContent = () => {
             <div className="lp-section-container relative z-10 text-center">
               <ScrollFadeIn>
                 <span className="lp-section-label justify-center mb-3">HOW WE COMPARE</span>
-                <p className="text-[11px] text-gray-400 text-center mb-5">Last reviewed: September 2026</p>
+                <p className="text-[11px] text-gray-400 text-center mb-5">Last reviewed: December 2026</p>
                 <h1 className="text-4xl md:text-5xl lg:text-[3.25rem] font-bold leading-[1.1] text-gray-900 mb-5 tracking-tight">
                   YAHSHUA HRIS<br className="hidden md:inline" />
                   <span className="text-primary"> vs the competition.</span>
@@ -173,7 +173,7 @@ const CompetitorsContent = () => {
                   ))}
                 </div>
                 <p className="text-xs text-gray-400 text-center mt-6 max-w-lg mx-auto">
-                  Competitor details sourced from each vendor&apos;s public website as of September 2026. Pricing and packaging change, so confirm current terms with each vendor.
+                  Competitor details sourced from each vendor&apos;s public website as of December 2026. Pricing and packaging change, so confirm current terms with each vendor.
                 </p>
               </ScrollFadeIn>
             </div>

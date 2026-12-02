@@ -14,12 +14,12 @@ const valueProps = [
   {
     title: "Multi-Channel Job Posting Included",
     body: "Launch hiring campaigns across LinkedIn, Facebook, and YAHSHUA Jobs from one dashboard. GreatDay HR's recruitment tools are a paid add-on, not part of its base package.",
-    metric: "80% faster job posting. No add-on fees.",
+    metric: "One dashboard for LinkedIn, Facebook and YAHSHUA Jobs. No add-on fees.",
   },
   {
     title: "Performance Management Included",
     body: "Built-in evaluation module with templates, custom forms, and scheduling. GreatDay HR lists performance management as an optional add-on on top of its base plan.",
-    metric: "100% evaluation accuracy. No extra cost.",
+    metric: "Custom forms, scheduled cycles, full history. No extra cost.",
   },
   {
     title: "Guided DOLE Compliance Module",
@@ -39,7 +39,7 @@ const valueProps = [
   {
     title: "Complete Hiring-to-Offboarding",
     body: "Screen, Orient, Manage, Train, Evaluate, and Separate all run on one flat-rate plan. GreatDay HR unbundles recruitment and performance into paid add-ons, so a full hiring-to-offboarding workflow costs more the more of it you use.",
-    metric: "70% time savings. 95% process efficiency.",
+    metric: "Six stages, one plan price: Screen, Orient, Manage, Train, Evaluate, Separate.",
   },
 ];
 

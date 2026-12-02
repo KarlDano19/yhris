@@ -49,7 +49,7 @@ const SproutAlternativeContent = () => {
           <div className="lp-section-container relative z-10 text-center">
             <ScrollFadeIn>
               <span className="lp-section-label justify-center mb-3">SPROUT HR ALTERNATIVE</span>
-              <p className="text-[11px] text-gray-400 text-center mb-5">Last reviewed: September 2026</p>
+              <p className="text-[11px] text-gray-400 text-center mb-5">Last reviewed: December 2026</p>
               <h1 className="text-4xl md:text-5xl lg:text-[3.25rem] font-bold leading-[1.1] text-gray-900 mb-5 tracking-tight">
                 Looking for a<br className="hidden md:inline" />
                 <span className="text-primary"> Sprout HR alternative?</span>
@@ -110,7 +110,7 @@ const SproutAlternativeContent = () => {
                   YAHSHUA HRIS: built for Philippine SMEs, not enterprise procurement.
                 </h2>
                 <p className="text-base text-gray-500 leading-relaxed">
-                  Flat pricing at {PRICING_LABELS.base}/month for up to {YAHSHUA_PRICING.employeeCap} employees, with a simple {PRICING_LABELS.excess}/employee fee above that. Multi-platform job posting, a pre-screened talent pool, and a guided DOLE Module covering company registration through the OSH program and annual safety reports all ship in the same plan, no add-ons required.
+                  Flat pricing at {PRICING_LABELS.base}/month for up to {YAHSHUA_PRICING.employeeCap} employees, with a simple {PRICING_LABELS.excess}/employee fee above that. Multi-platform job posting, applicant history and candidate pools, and a guided DOLE Module covering company registration through the OSH program and annual safety reports all ship in the same plan, no add-ons required.
                 </p>
               </div>
             </ScrollFadeIn>
