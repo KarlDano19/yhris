@@ -35,6 +35,8 @@ export const BLOG_COVERS = {
   'bir-form-1604-c-alphalist-2026-philippines': { path: '/blog/bir-form-1604-c-alphalist-2026-philippines.png', width: 1200, height: 628 },
   'pagibig-contribution-table-2026-philippines': { path: '/blog/pagibig-contribution-table-2026-philippines.png', width: 1200, height: 628 },
   'bir-form-2316-philippines-2026': { path: '/blog/bir-form-2316-philippines-2026.png', width: 1200, height: 628 },
+  '13th-month-pay-report-dole-philippines-2027': { path: '/blog/13th-month-pay-report-dole-philippines-2027.png', width: 1200, height: 628 },
+  'philippine-holidays-2027-regular-special-days-pay': { path: '/blog/philippine-holidays-2027-regular-special-days-pay.png', width: 1200, height: 628 },
 } as const;
 
 export type BlogCoverSlug = keyof typeof BLOG_COVERS;

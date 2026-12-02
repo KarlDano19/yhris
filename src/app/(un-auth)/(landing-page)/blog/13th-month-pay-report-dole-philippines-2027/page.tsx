@@ -3,14 +3,14 @@ import ThirteenthMonthReportArticle from "@/components/pages/(un-auth)/(landing-
 import PixelEvents from '@/components/PixelEvents';
 import { BLOG_DATES, blogIso } from '@/lib/blogDates';
 import { thirteenthMonthReportFaqs } from '@/lib/blogFaqs';
-import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/ogImage';
+import { blogCoverImages, blogCoverTwitterImages, blogCoverUrl } from '@/lib/blogCovers';
 
 export const metadata: Metadata = {
   title: '13th Month Pay Report to DOLE 2027: Deadline and How to File',
   description: 'File the 13th month pay compliance report at reports.dole.gov.ph by January 15, 2027. What goes in it, how to file step by step, and what happens if you skip it.',
   keywords: '13th month pay report DOLE, 13th month pay compliance report 2027, reports.dole.gov.ph 13th month, DOLE online compliance portal, Labor Advisory 21 2026, 13th month pay report deadline January 15, how to file 13th month pay report',
   openGraph: {
-    images: OG_IMAGES,
+    images: blogCoverImages('13th-month-pay-report-dole-philippines-2027'),
     title: '13th Month Pay Report to DOLE: The January 15, 2027 Deadline and How to File It',
     description: 'Pay by December 24, 2026, then file the report of compliance by January 15, 2027. The eight items it contains, the filing steps, and the risk of not filing.',
     type: 'article',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     authors: ['YAHSHUA HRIS Team'],
   },
   twitter: {
-    images: TWITTER_IMAGES,
+    images: blogCoverTwitterImages('13th-month-pay-report-dole-philippines-2027'),
     card: 'summary_large_image',
     title: '13th Month Pay Report to DOLE 2027: Deadline and How to File',
     description: 'Report of compliance due January 15, 2027 on reports.dole.gov.ph. Contents, filing steps and what happens if you do not file.',
@@ -38,7 +38,7 @@ const jsonLd = {
       "@id": "https://yahshuahris.com/blog/13th-month-pay-report-dole-philippines-2027#article",
       "headline": "13th Month Pay Report to DOLE: The January 15, 2027 Deadline and How to File It",
       "description": "Employers must pay 13th month pay by December 24, 2026 and file a report of compliance on the DOLE Online Compliance Portal not later than January 15, 2027. What the report contains, how to file it, and the risk of not filing.",
-      "image": "https://yahshuahris.com/preview-image.png",
+      "image": blogCoverUrl('13th-month-pay-report-dole-philippines-2027'),
       "datePublished": blogIso(BLOG_DATES['13th-month-pay-report-dole-philippines-2027'].published),
       "dateModified": blogIso(BLOG_DATES['13th-month-pay-report-dole-philippines-2027'].modified),
       "author": {
