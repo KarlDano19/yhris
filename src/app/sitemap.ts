@@ -141,6 +141,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/blog/philippine-holidays-2027-regular-special-days-pay`,
+      lastModified: new Date(BLOG_DATES['philippine-holidays-2027-regular-special-days-pay'].modified),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${BASE_URL}/blog/13th-month-pay-report-dole-philippines-2027`,
       lastModified: new Date(BLOG_DATES['13th-month-pay-report-dole-philippines-2027'].modified),
       changeFrequency: 'monthly',

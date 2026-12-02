@@ -236,7 +236,7 @@ const HolidayPayComputationArticle = () => {
               <p style={{ marginBottom: "2.5rem" }}>
                 Add night differential or premium pay on top where they apply, as in our{" "}
                 <Link href="/blog/night-differential-holiday-pay-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>night differential and holiday stacking guide</Link>. December 24 is also the deadline for{" "}
-                <Link href="/blog/13th-month-pay-computation-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>13th month pay</Link>, so the same payroll week carries both.
+                <Link href="/blog/13th-month-pay-computation-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>13th month pay</Link>, so the same payroll week carries both. For the 2027 list, including six holidays that fall on a Saturday, see our <Link href="/blog/philippine-holidays-2027-regular-special-days-pay" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>Philippine holidays 2027 guide</Link>.
               </p>
 
               {/* H2 */}
@@ -352,6 +352,11 @@ const HolidayPayComputationArticle = () => {
                 <li>
                   <Link href="/blog/13th-month-pay-computation-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     13th Month Pay Computation 2026: Formula and Calculator →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/philippine-holidays-2027-regular-special-days-pay" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Philippine Holidays 2027: Every Regular and Special Day, and What Each One Pays →
                   </Link>
                 </li>
                 <li>

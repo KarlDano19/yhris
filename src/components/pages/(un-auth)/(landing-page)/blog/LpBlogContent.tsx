@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "philippine-holidays-2027-regular-special-days-pay",
+    category: "DOLE Compliance",
+    title: "Philippine Holidays 2027: Every Regular and Special Day, and What Each One Pays",
+    excerpt: "Proclamation 1427 sets 10 regular holidays, 8 special non-working days and 1 special working day. The full list, the DOLE pay rules, and six holidays that fall on a Saturday.",
+    date: "December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "13th-month-pay-report-dole-philippines-2027",
     category: "DOLE Compliance",
     title: "13th Month Pay Report to DOLE: The January 15, 2027 Deadline and How to File It",
