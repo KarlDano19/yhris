@@ -173,7 +173,7 @@ const CompetitorsContent = () => {
                   ))}
                 </div>
                 <p className="text-xs text-gray-400 text-center mt-6 max-w-lg mx-auto">
-                  Competitor details sourced from each vendor&apos;s public website as of December 2026. Pricing and packaging change, so confirm current terms with each vendor.
+                  Competitor details sourced from each vendor&apos;s public website as of December 2026. Pricing and packaging change, so confirm current terms with each vendor. For published prices across more vendors, see our <Link href="/blog/hris-pricing-philippines-2026" className="underline hover:text-primary">HRIS pricing guide</Link>.
                 </p>
               </ScrollFadeIn>
             </div>

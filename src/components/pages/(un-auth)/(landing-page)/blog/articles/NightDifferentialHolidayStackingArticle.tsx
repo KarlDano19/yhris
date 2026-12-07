@@ -65,7 +65,7 @@ const NightDifferentialHolidayStackingArticle = () => {
               </div>
 
               <p style={{ fontSize: "1.125rem", color: "#374151", marginBottom: "2rem" }}>
-                Our <Link href="/blog/philippine-holiday-pay-computation-guide" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>holiday pay computation guide</Link> covers the base rates: 100% unworked, 200% worked, 260% on a rest day. Those numbers are correct for a single-shift, daytime workforce. They are incomplete for any multi-branch operation running night shifts, 24/7 retail, or BPO seats, where holidays, rest days, night hours, and overtime routinely collide on the same shift.
+                Our <Link href="/blog/philippine-holiday-pay-computation-guide" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>holiday pay computation guide</Link> covers the base rates: 100% unworked, 200% worked, 260% on a rest day. Those numbers are correct for a single-shift, daytime workforce. They are incomplete for any multi-branch operation running night shifts, 24/7 retail, or BPO seats, where holidays, rest days, night hours, and overtime routinely collide on the same shift. For the dates to plan around, see our <Link href="/blog/philippine-holidays-2027-regular-special-days-pay" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>Philippine holidays 2027 guide</Link>.
               </p>
               <p style={{ marginBottom: "1.5rem" }}>
                 This guide covers only that overlap: what happens when night differential meets a holiday, a rest day, overtime, or more than one of these at once.
