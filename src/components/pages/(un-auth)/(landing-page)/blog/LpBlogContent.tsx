@@ -11,6 +11,7 @@ const posts: BlogPost[] = [
   {
     slug: "philippine-leave-entitlements-2027",
     category: "Statutory Compliance",
+    image: "/blog/philippine-leave-entitlements-2027.png",
     title: "Philippine Leave Entitlements 2027: Every Statutory Leave Employers Must Grant",
     excerpt: "Service incentive leave, maternity, paternity, solo parent, VAWC and special leave for women: the days, who qualifies, who pays, and what happens to unused days.",
     date: "December 2026",
@@ -19,6 +20,7 @@ const posts: BlogPost[] = [
   {
     slug: "philippine-payroll-compliance-calendar-2027",
     category: "Statutory Compliance",
+    image: "/blog/philippine-payroll-compliance-calendar-2027.png",
     title: "Philippine Payroll Compliance Calendar 2027: Every Employer Deadline, Month by Month",
     excerpt: "SSS, PhilHealth, Pag-IBIG and BIR 1601-C dates for all 12 months of 2027, the January filings, and the deadlines that land on a weekend or holiday, with the day we suggest you pay.",
     date: "December 2026",

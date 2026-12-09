@@ -3,12 +3,14 @@ import LeaveEntitlements2027Article from "@/components/pages/(un-auth)/(landing-
 import PixelEvents from '@/components/PixelEvents';
 import { BLOG_DATES, blogIso } from '@/lib/blogDates';
 import { leaveEntitlementsFaqs } from '@/lib/blogFaqs';
+import { blogCoverImages, blogCoverTwitterImages, blogCoverUrl } from '@/lib/blogCovers';
 
 export const metadata: Metadata = {
   title: 'Philippine Leave Entitlements 2027: Every Statutory Leave',
   description: 'Service incentive leave, maternity, paternity, solo parent, VAWC and special leave for women: days, eligibility, who pays, and unused leave. Verified December 2026.',
   keywords: 'statutory leave Philippines, leave entitlements Philippines 2027, service incentive leave, maternity leave 105 days RA 11210, paternity leave RA 8187, solo parent leave RA 11861, VAWC leave, special leave for women RA 9710, leave policy Philippines employers',
   openGraph: {
+    images: blogCoverImages('philippine-leave-entitlements-2027'),
     title: 'Philippine Leave Entitlements 2027: Every Statutory Leave Employers Must Grant',
     description: 'The days, who qualifies, who pays and what happens to unused days for each statutory leave in the Philippines.',
     type: 'article',
@@ -18,6 +20,7 @@ export const metadata: Metadata = {
     authors: ['YAHSHUA HRIS Team'],
   },
   twitter: {
+    images: blogCoverTwitterImages('philippine-leave-entitlements-2027'),
     card: 'summary_large_image',
     title: 'Philippine Leave Entitlements 2027: Every Statutory Leave',
     description: 'Every statutory leave in the Philippines in one place: service incentive, maternity, paternity, solo parent, VAWC and special leave for women.',
@@ -35,6 +38,7 @@ const jsonLd = {
       "@id": "https://yahshuahris.com/blog/philippine-leave-entitlements-2027#article",
       "headline": "Philippine Leave Entitlements 2027: Every Statutory Leave Employers Must Grant",
       "description": "The statutory leaves Philippine employers must grant in 2027: service incentive leave, maternity, paternity, solo parent, VAWC and special leave for women, with eligibility, pay and treatment of unused days.",
+      "image": blogCoverUrl('philippine-leave-entitlements-2027'),
       "datePublished": blogIso(BLOG_DATES['philippine-leave-entitlements-2027'].published),
       "dateModified": blogIso(BLOG_DATES['philippine-leave-entitlements-2027'].modified),
       "author": {

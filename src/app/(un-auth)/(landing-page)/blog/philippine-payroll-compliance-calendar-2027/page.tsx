@@ -3,12 +3,14 @@ import PayrollComplianceCalendar2027Article from "@/components/pages/(un-auth)/(
 import PixelEvents from '@/components/PixelEvents';
 import { BLOG_DATES, blogIso } from '@/lib/blogDates';
 import { complianceCalendar2027Faqs } from '@/lib/blogFaqs';
+import { blogCoverImages, blogCoverTwitterImages, blogCoverUrl } from '@/lib/blogCovers';
 
 export const metadata: Metadata = {
   title: 'Philippine Payroll Compliance Calendar 2027: Employer Deadlines',
   description: 'SSS, PhilHealth, Pag-IBIG and BIR 1601-C dates for every month of 2027, the January filings, and which deadlines fall on a weekend or holiday. Verified December 2026.',
   keywords: 'payroll compliance calendar 2027 Philippines, employer deadlines 2027, SSS remittance deadline 2027, PhilHealth remittance schedule 2027, BIR 1601-C 2027, BIR Form 2316 January 2027, Pag-IBIG remittance schedule 2027, HR compliance calendar Philippines',
   openGraph: {
+    images: blogCoverImages('philippine-payroll-compliance-calendar-2027'),
     title: 'Philippine Payroll Compliance Calendar 2027: Every Employer Deadline, Month by Month',
     description: 'All 12 months of SSS, PhilHealth, Pag-IBIG and BIR 1601-C dates, the January 2027 filings, and the deadlines that land on a weekend or holiday.',
     type: 'article',
@@ -18,6 +20,7 @@ export const metadata: Metadata = {
     authors: ['YAHSHUA HRIS Team'],
   },
   twitter: {
+    images: blogCoverTwitterImages('philippine-payroll-compliance-calendar-2027'),
     card: 'summary_large_image',
     title: 'Philippine Payroll Compliance Calendar 2027: Employer Deadlines',
     description: 'Month-by-month SSS, PhilHealth, Pag-IBIG and BIR dates for 2027, with the weekend and holiday traps flagged.',
@@ -35,6 +38,7 @@ const jsonLd = {
       "@id": "https://yahshuahris.com/blog/philippine-payroll-compliance-calendar-2027#article",
       "headline": "Philippine Payroll Compliance Calendar 2027: Every Employer Deadline, Month by Month",
       "description": "Monthly SSS, PhilHealth, Pag-IBIG and BIR 1601-C deadlines for 2027, the January 2027 filings, and the deadlines that fall on a weekend or holiday, with the day we suggest paying or filing.",
+      "image": blogCoverUrl('philippine-payroll-compliance-calendar-2027'),
       "datePublished": blogIso(BLOG_DATES['philippine-payroll-compliance-calendar-2027'].published),
       "dateModified": blogIso(BLOG_DATES['philippine-payroll-compliance-calendar-2027'].modified),
       "author": {
