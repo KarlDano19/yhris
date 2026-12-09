@@ -17,6 +17,7 @@ export const BLOG_DATES = {
   'ai-workforce-management-philippines': { published: '2026-09-10', modified: '2026-09-10' },
   'sss-mandatory-provident-fund-philippines': { published: '2026-09-10', modified: '2026-09-10' },
   'final-pay-computation-philippines': { published: '2026-09-16', modified: '2026-09-16' },
+  'philippine-leave-entitlements-2027': { published: '2026-12-09', modified: '2026-12-09' },
   'bir-form-2316-philippines-2026': { published: '2026-11-25', modified: '2026-12-01' },
   '13th-month-pay-report-dole-philippines-2027': { published: '2026-12-02', modified: '2026-12-02' },
   'philippine-payroll-compliance-calendar-2027': { published: '2026-12-09', modified: '2026-12-09' },

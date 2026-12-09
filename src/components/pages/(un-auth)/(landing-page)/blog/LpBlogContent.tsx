@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "philippine-leave-entitlements-2027",
+    category: "Statutory Compliance",
+    title: "Philippine Leave Entitlements 2027: Every Statutory Leave Employers Must Grant",
+    excerpt: "Service incentive leave, maternity, paternity, solo parent, VAWC and special leave for women: the days, who qualifies, who pays, and what happens to unused days.",
+    date: "December 2026",
+    readTime: "8 min read",
+  },
+  {
     slug: "philippine-payroll-compliance-calendar-2027",
     category: "Statutory Compliance",
     title: "Philippine Payroll Compliance Calendar 2027: Every Employer Deadline, Month by Month",

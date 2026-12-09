@@ -243,6 +243,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/blog/philippine-leave-entitlements-2027`,
+      lastModified: new Date(BLOG_DATES['philippine-leave-entitlements-2027'].modified),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${BASE_URL}/blog/final-pay-computation-philippines`,
       lastModified: new Date(BLOG_DATES['final-pay-computation-philippines'].modified),
       changeFrequency: 'monthly',
