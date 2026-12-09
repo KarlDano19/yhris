@@ -147,6 +147,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/blog/philippine-payroll-compliance-calendar-2027`,
+      lastModified: new Date(BLOG_DATES['philippine-payroll-compliance-calendar-2027'].modified),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${BASE_URL}/blog/13th-month-pay-report-dole-philippines-2027`,
       lastModified: new Date(BLOG_DATES['13th-month-pay-report-dole-philippines-2027'].modified),
       changeFrequency: 'monthly',

@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "philippine-payroll-compliance-calendar-2027",
+    category: "Statutory Compliance",
+    title: "Philippine Payroll Compliance Calendar 2027: Every Employer Deadline, Month by Month",
+    excerpt: "SSS, PhilHealth, Pag-IBIG and BIR 1601-C dates for all 12 months of 2027, the January filings, and the deadlines that land on a weekend or holiday, with the day we suggest you pay.",
+    date: "December 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "philippine-holidays-2027-regular-special-days-pay",
     category: "DOLE Compliance",
     image: "/blog/philippine-holidays-2027-regular-special-days-pay.png",
