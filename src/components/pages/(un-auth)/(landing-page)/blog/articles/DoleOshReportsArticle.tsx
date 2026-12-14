@@ -297,6 +297,11 @@ const DoleOshReportsArticle = () => {
                     Philippine Compliance 2026: One System, Not Five Checklists →
                   </Link>
                 </li>
+                <li>
+                  <Link href="/blog/philippine-payroll-compliance-calendar-2027" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Philippine Payroll Compliance Calendar 2027: Every Employer Deadline →
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>

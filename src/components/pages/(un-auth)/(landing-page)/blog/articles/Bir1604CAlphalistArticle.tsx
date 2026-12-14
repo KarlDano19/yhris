@@ -268,6 +268,11 @@ const Bir1604CAlphalistArticle = () => {
                     De Minimis Benefits 2026: New BIR Ceilings →
                   </Link>
                 </li>
+                <li>
+                  <Link href="/blog/philippine-payroll-compliance-calendar-2027" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Philippine Payroll Compliance Calendar 2027: Every Employer Deadline →
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>

@@ -37,7 +37,7 @@ export const thirteenthMonthFaqs = [
   },
   {
     q: "Do employers need to file a 13th month pay report with DOLE?",
-    a: "Yes. Covered employers submit a 13th Month Pay Compliance Report through reports.dole.gov.ph by January 15 of the following year. The deadline for 2025 payments was January 15, 2026.",
+    a: "Yes. Covered employers submit a 13th Month Pay Compliance Report through reports.dole.gov.ph by January 15 of the following year. For 2026 payments the deadline is Friday, January 15, 2027, under DOLE Labor Advisory No. 21, Series of 2026.",
   },
   {
     q: "Paano mag-compute ng 13th month pay?",
@@ -193,7 +193,7 @@ const ThirteenthMonthPayComputationArticle = () => {
                 <strong style={{ color: "#111827" }}>Mistake 3: Applying one rate to the whole year.</strong> Raises and wage order increases change the monthly basic salary. Use each month&apos;s actual rate. In 2026 this affects every region that raised its minimum wage mid-year.
               </p>
               <p style={{ ...mistake, marginBottom: "2.5rem" }}>
-                <strong style={{ color: "#111827" }}>Mistake 4: Forgetting the DOLE compliance report.</strong> After paying, employers submit a 13th Month Pay Compliance Report at reports.dole.gov.ph by January 15 of the following year. Missing it is a separate gap from the payment itself.
+                <strong style={{ color: "#111827" }}>Mistake 4: Forgetting the DOLE compliance report.</strong> After paying, employers submit a 13th Month Pay Compliance Report at reports.dole.gov.ph by January 15 of the following year. For 2026 payments that is Friday, January 15, 2027. Missing it is a separate gap from the payment itself. See our <Link href="/blog/13th-month-pay-report-dole-philippines-2027" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>13th month pay report guide</Link> for what goes in it and how to file.
               </p>
 
               {/* H2: Tax */}
@@ -210,7 +210,7 @@ const ThirteenthMonthPayComputationArticle = () => {
               <ul style={{ paddingLeft: "1.5rem", marginBottom: "2.5rem", listStyleType: "disc" }}>
                 <li style={{ marginBottom: "0.5rem" }}><strong style={{ color: "#111827" }}>December 24, 2026:</strong> full 13th month pay released to current employees. If you pay in two halves, the first half goes out before the opening of the school year.</li>
                 <li style={{ marginBottom: "0.5rem" }}><strong style={{ color: "#111827" }}>Within 30 days of separation:</strong> prorated 13th month pay for resigned or separated employees, as part of final pay (DOLE Labor Advisory No. 06-20). See our <Link href="/blog/final-pay-computation-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>final pay guide</Link>.</li>
-                <li style={{ marginBottom: "0.5rem" }}><strong style={{ color: "#111827" }}>January 15, 2027:</strong> 13th Month Pay Compliance Report due at reports.dole.gov.ph, following the pattern of January 15, 2026 for 2025 payments.</li>
+                <li style={{ marginBottom: "0.5rem" }}><strong style={{ color: "#111827" }}>January 15, 2027:</strong> 13th Month Pay Compliance Report due at reports.dole.gov.ph, under DOLE Labor Advisory No. 21, Series of 2026.</li>
               </ul>
 
               {/* H2: Cash flow */}

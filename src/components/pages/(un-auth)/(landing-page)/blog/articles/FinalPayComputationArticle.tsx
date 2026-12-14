@@ -83,7 +83,7 @@ const FinalPayComputationArticle = () => {
               </p>
               <ul style={{ paddingLeft: "1.5rem", marginBottom: "1.5rem", listStyleType: "disc" }}>
                 <li style={{ marginBottom: "0.5rem" }}>Unpaid earned salary up to the last day actually worked</li>
-                <li style={{ marginBottom: "0.5rem" }}>Cash conversion of unused Service Incentive Leave (5 days per year under Article 95, for employees with at least one year of service, subject to standard exemptions)</li>
+                <li style={{ marginBottom: "0.5rem" }}>Cash conversion of unused Service Incentive Leave (5 days per year under Article 95, for employees with at least one year of service, subject to standard exemptions; see our <Link href="/blog/philippine-leave-entitlements-2027" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>leave entitlements guide</Link>)</li>
                 <li style={{ marginBottom: "0.5rem" }}>Cash conversion of any additional unused vacation or sick leave the company policy or CBA already treats as convertible</li>
                 <li style={{ marginBottom: "0.5rem" }}>Pro-rated 13th month pay under Presidential Decree 851</li>
                 <li style={{ marginBottom: "0.5rem" }}>Any pro-rated bonuses or commissions already earned and demandable under company policy</li>

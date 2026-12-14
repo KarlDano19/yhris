@@ -171,7 +171,7 @@ const ProbationaryToRegularArticle = () => {
                       { b: "SSS, PhilHealth, Pag-IBIG", p: "Yes. Coverage and contributions apply as soon as the employee starts." },
                       { b: "13th month pay", p: "Yes, once they have worked at least one month, pro-rated for the time served." },
                       { b: "Overtime, holiday pay, night differential", p: "Yes, where the work and the employee qualify for them under the Labor Code." },
-                      { b: "Service incentive leave (5 days)", p: "Only after one year of service, so generally not during a six-month probation." },
+                      { b: "Service incentive leave (5 days)", p: <>Only after one year of service, so generally not during a six-month probation. See our <Link href="/blog/philippine-leave-entitlements-2027" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>leave entitlements guide</Link> for the other statutory leaves.</> },
                       { b: "Company benefits such as HMO or vacation leave credits", p: "Set by your policy, not by law. Many companies start them at regularization, so state this in the contract." },
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>

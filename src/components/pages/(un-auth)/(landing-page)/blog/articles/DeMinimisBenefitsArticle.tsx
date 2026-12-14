@@ -242,6 +242,11 @@ const DeMinimisBenefitsArticle = () => {
                     Final Pay Computation for Resigned Employees →
                   </Link>
                 </li>
+                <li>
+                  <Link href="/blog/philippine-leave-entitlements-2027" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Philippine Leave Entitlements 2027: Every Statutory Leave Employers Must Grant →
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>
