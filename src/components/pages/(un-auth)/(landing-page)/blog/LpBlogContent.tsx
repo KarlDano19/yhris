@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "rest-day-overtime-rdot-computation-philippines",
+    category: "Payroll Compliance",
+    title: "RDOT Computation in the Philippines (2026): Rest Day Overtime Rate and Examples",
+    excerpt: "Rest day overtime is paid at 169% of the hourly rate: 130% for the rest day times a further 130%. The formula, five ₱755 examples, and what changes for monthly-paid employees.",
+    date: "December 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "paano-mag-compute-13th-month-pay-2026",
     category: "Payroll Compliance",
     title: "Paano Mag-compute ng 13th Month Pay 2026: 6 na Halimbawa, Mula Bagong Hire Hanggang Nag-resign",

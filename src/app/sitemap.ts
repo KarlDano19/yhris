@@ -243,6 +243,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/blog/rest-day-overtime-rdot-computation-philippines`,
+      lastModified: new Date(BLOG_DATES['rest-day-overtime-rdot-computation-philippines'].modified),
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: `${BASE_URL}/blog/paano-mag-compute-13th-month-pay-2026`,
       lastModified: new Date(BLOG_DATES['paano-mag-compute-13th-month-pay-2026'].modified),
       changeFrequency: 'monthly',

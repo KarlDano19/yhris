@@ -154,7 +154,7 @@ const OvertimePayComputationArticle = () => {
                 ]}
               />
               <p style={{ fontSize: "0.85rem", color: "#6b7280", marginBottom: "2.5rem" }}>
-                Night shift overtime covers overtime hours between 10:00 PM and 6:00 AM and adds the 10% night shift differential. Source: DOLE Bureau of Working Conditions, Handbook on Workers&apos; Statutory Monetary Benefits. For the first 8 hours on these days, see our <Link href="/blog/philippine-holiday-pay-computation-guide" style={link}>holiday pay guide</Link> and <Link href="/blog/night-differential-holiday-pay-philippines" style={link}>night differential guide</Link>.
+                Night shift overtime covers overtime hours between 10:00 PM and 6:00 AM and adds the 10% night shift differential. Source: DOLE Bureau of Working Conditions, Handbook on Workers&apos; Statutory Monetary Benefits. For the first 8 hours on these days, see our <Link href="/blog/philippine-holiday-pay-computation-guide" style={link}>holiday pay guide</Link> and <Link href="/blog/night-differential-holiday-pay-philippines" style={link}>night differential guide</Link>. For rest day overtime in detail, including monthly-paid employees, see our <Link href="/blog/rest-day-overtime-rdot-computation-philippines" style={link}>RDOT computation guide</Link>.
               </p>
 
               {/* H2: Peso table */}
@@ -308,6 +308,11 @@ const OvertimePayComputationArticle = () => {
                 <li>
                   <Link href="/blog/ncr-minimum-wage-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     Metro Manila Minimum Wage 2026: NCR-28 Rates →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/rest-day-overtime-rdot-computation-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    RDOT Computation: Rest Day Overtime Rate and Examples →
                   </Link>
                 </li>
                 <li>
