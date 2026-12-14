@@ -3,14 +3,14 @@ import ThirteenthMonthTaglishArticle from "@/components/pages/(un-auth)/(landing
 import PixelEvents from '@/components/PixelEvents';
 import { BLOG_DATES, blogIso } from '@/lib/blogDates';
 import { thirteenthMonthTaglishFaqs } from '@/lib/blogFaqs';
-import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/ogImage';
+import { blogCoverImages, blogCoverTwitterImages, blogCoverUrl } from '@/lib/blogCovers';
 
 export const metadata: Metadata = {
   title: 'Paano Mag-compute ng 13th Month Pay 2026: 6 Halimbawa',
   description: 'Kabuuang basic salary na kinita ÷ 12. 6 na halimbawa: bagong hire, may unpaid leave, daily-paid, nag-resign. Deadline Dec 24, 2026 ayon sa DOLE.',
   keywords: 'paano mag compute ng 13th month pay, paano mag compute ng 13th month pay 2026, 13th month pay computation tagalog, magkano ang 13th month pay ko, 13th month pay bagong hire, 13th month pay nag-resign, 13th month pay unpaid leave, Labor Advisory 21 2026',
   openGraph: {
-    images: OG_IMAGES,
+    images: blogCoverImages('paano-mag-compute-13th-month-pay-2026'),
     title: 'Paano Mag-compute ng 13th Month Pay 2026: 6 na Halimbawa, Mula Bagong Hire Hanggang Nag-resign',
     description: 'Ang formula, ang anim na halimbawa ayon sa sitwasyon mo, at kung ano ang kasama at hindi kasama sa basic salary. Deadline: December 24, 2026.',
     type: 'article',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     authors: ['YAHSHUA HRIS Team'],
   },
   twitter: {
-    images: TWITTER_IMAGES,
+    images: blogCoverTwitterImages('paano-mag-compute-13th-month-pay-2026'),
     card: 'summary_large_image',
     title: 'Paano Mag-compute ng 13th Month Pay 2026: 6 Halimbawa',
     description: 'Kabuuang basic salary na kinita ÷ 12, bayad bago o sa December 24, 2026. May halimbawa para sa bagong hire, unpaid leave at nag-resign.',
@@ -39,7 +39,7 @@ const jsonLd = {
       "headline": "Paano Mag-compute ng 13th Month Pay 2026: 6 na Halimbawa, Mula Bagong Hire Hanggang Nag-resign",
       "description": "Ang 13th month pay ay ang kabuuang basic salary na kinita mula January 1 hanggang December 31, hinati sa 12, at dapat bayad bago o sa December 24, 2026. Anim na halimbawa ayon sa sitwasyon ng empleyado.",
       "inLanguage": "tl",
-      "image": "https://yahshuahris.com/preview-image.png",
+      "image": blogCoverUrl('paano-mag-compute-13th-month-pay-2026'),
       "datePublished": blogIso(BLOG_DATES['paano-mag-compute-13th-month-pay-2026'].published),
       "dateModified": blogIso(BLOG_DATES['paano-mag-compute-13th-month-pay-2026'].modified),
       "author": {

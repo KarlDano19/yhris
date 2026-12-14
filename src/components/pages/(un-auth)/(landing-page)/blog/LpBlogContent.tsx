@@ -11,6 +11,7 @@ const posts: BlogPost[] = [
   {
     slug: "rest-day-overtime-rdot-computation-philippines",
     category: "Payroll Compliance",
+    image: "/blog/rest-day-overtime-rdot-computation-philippines.png",
     title: "RDOT Computation in the Philippines (2026): Rest Day Overtime Rate and Examples",
     excerpt: "Rest day overtime is paid at 169% of the hourly rate: 130% for the rest day times a further 130%. The formula, five ₱755 examples, and what changes for monthly-paid employees.",
     date: "December 2026",
@@ -19,6 +20,7 @@ const posts: BlogPost[] = [
   {
     slug: "paano-mag-compute-13th-month-pay-2026",
     category: "Payroll Compliance",
+    image: "/blog/paano-mag-compute-13th-month-pay-2026.png",
     title: "Paano Mag-compute ng 13th Month Pay 2026: 6 na Halimbawa, Mula Bagong Hire Hanggang Nag-resign",
     excerpt: "Kabuuang basic salary na kinita ÷ 12, bayad bago o sa December 24, 2026. Anim na halimbawa ayon sa sitwasyon: bagong hire, may unpaid leave, daily-paid at nag-resign.",
     date: "December 2026",
