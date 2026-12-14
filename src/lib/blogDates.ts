@@ -20,6 +20,7 @@ export const BLOG_DATES = {
   'philippine-leave-entitlements-2027': { published: '2026-12-09', modified: '2026-12-09' },
   'bir-form-2316-philippines-2026': { published: '2026-11-25', modified: '2026-12-01' },
   '13th-month-pay-report-dole-philippines-2027': { published: '2026-12-02', modified: '2026-12-02' },
+  'paano-mag-compute-13th-month-pay-2026': { published: '2026-12-14', modified: '2026-12-14' },
   'philippine-payroll-compliance-calendar-2027': { published: '2026-12-09', modified: '2026-12-09' },
   'philippine-holidays-2027-regular-special-days-pay': { published: '2026-12-02', modified: '2026-12-02' },
   'de-minimis-benefits-2026-philippines': { published: '2026-09-16', modified: '2026-09-16' },

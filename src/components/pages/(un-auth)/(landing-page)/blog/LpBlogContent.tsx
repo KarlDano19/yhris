@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "paano-mag-compute-13th-month-pay-2026",
+    category: "Payroll Compliance",
+    title: "Paano Mag-compute ng 13th Month Pay 2026: 6 na Halimbawa, Mula Bagong Hire Hanggang Nag-resign",
+    excerpt: "Kabuuang basic salary na kinita ÷ 12, bayad bago o sa December 24, 2026. Anim na halimbawa ayon sa sitwasyon: bagong hire, may unpaid leave, daily-paid at nag-resign.",
+    date: "December 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "philippine-leave-entitlements-2027",
     category: "Statutory Compliance",
     image: "/blog/philippine-leave-entitlements-2027.png",

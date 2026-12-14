@@ -262,6 +262,11 @@ const ThirteenthMonthPayComputationArticle = () => {
               <p className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-3">Related Reading</p>
               <ul className="space-y-2">
                 <li>
+                  <Link href="/blog/paano-mag-compute-13th-month-pay-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Paano Mag-compute ng 13th Month Pay 2026: 6 na Halimbawa (Taglish) →
+                  </Link>
+                </li>
+                <li>
                   <Link href="/blog/q4-payroll-compliance-deadlines-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     Q4 2026 Payroll Deadlines: Your Compliance Countdown →
                   </Link>
