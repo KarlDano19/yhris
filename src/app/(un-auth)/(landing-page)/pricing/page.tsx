@@ -10,20 +10,20 @@ import { YAHSHUA_PRICING, PRICING_LABELS } from '@/lib/yahshuaPricing';
 import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/ogImage';
 
 export const metadata = {
-  title: 'YAHSHUA HRIS Pricing: ₱7,000/Month + ₱35,000 One-Time Setup',
-  description: '₱7,000 a month for up to 100 employees, then ₱60 per extra employee, plus a one-time ₱35,000 setup fee. YAHSHUA One Payroll included. Prices exclude VAT.',
+  title: 'YAHSHUA HRIS Pricing: ₱7,000/Month, HRIS Only or With Payroll',
+  description: '₱7,000 a month for up to 100 employees. HRIS is free with YAHSHUA One Payroll (₱35,000 one-time setup). HRIS-only has no setup fee. Excludes VAT.',
   openGraph: {
     images: OG_IMAGES,
-    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month + ₱35,000 One-Time Setup',
-    description: '₱7,000 a month for up to 100 employees, then ₱60 per extra employee, plus a one-time ₱35,000 setup fee. YAHSHUA One Payroll included. Prices exclude VAT.',
+    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month, HRIS Only or With Payroll',
+    description: '₱7,000 a month for up to 100 employees. HRIS is free with YAHSHUA One Payroll (₱35,000 one-time setup). HRIS-only has no setup fee. Excludes VAT.',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     images: TWITTER_IMAGES,
     card: 'summary_large_image',
-    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month + ₱35,000 One-Time Setup',
-    description: '₱7,000 a month for up to 100 employees, plus a one-time ₱35,000 setup fee. YAHSHUA One Payroll included.',
+    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month, HRIS Only or With Payroll',
+    description: '₱7,000 a month for up to 100 employees. HRIS free with YAHSHUA One Payroll (₱35,000 setup), or HRIS-only with no setup fee.',
   },
   alternates: {
     canonical: 'https://yahshuahris.com/pricing'
@@ -42,19 +42,36 @@ const jsonLd = {
       "operatingSystem": "Web",
       "url": "https://yahshuahris.com",
       "description": `All-in-one HR management system for Philippine businesses. Flat pricing starting at ${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees. Includes DOLE compliance automation, 201 document management, performance evaluation, and single sign-on with YAHSHUA One Payroll.`,
-      "offers": {
-        "@type": "Offer",
-        "price": String(YAHSHUA_PRICING.basePrice),
-        "priceCurrency": YAHSHUA_PRICING.currency,
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "YAHSHUA HRIS with YAHSHUA One Payroll",
           "price": String(YAHSHUA_PRICING.basePrice),
           "priceCurrency": YAHSHUA_PRICING.currency,
-          "unitText": "month"
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": String(YAHSHUA_PRICING.basePrice),
+            "priceCurrency": YAHSHUA_PRICING.currency,
+            "unitText": "month"
+          },
+          "description": `${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees, plus ${PRICING_LABELS.excess} per additional employee per month and a one-time ${PRICING_LABELS.setup} setup fee covering implementation, data migration, and onboarding training. YAHSHUA HRIS is complimentary with a YAHSHUA One Payroll subscription. VAT excluded. No long-term contracts.`,
+          "url": "https://yahshuahris.com/pricing"
         },
-        "description": `${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees, plus ${PRICING_LABELS.excess} per additional employee per month and a one-time ${PRICING_LABELS.setup} setup fee. VAT excluded. YAHSHUA One Payroll included. No long-term contracts.`,
-        "url": "https://yahshuahris.com/pricing"
-      },
+        {
+          "@type": "Offer",
+          "name": "YAHSHUA HRIS only",
+          "price": String(YAHSHUA_PRICING.basePrice),
+          "priceCurrency": YAHSHUA_PRICING.currency,
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": String(YAHSHUA_PRICING.basePrice),
+            "priceCurrency": YAHSHUA_PRICING.currency,
+            "unitText": "month"
+          },
+          "description": `For companies that already have a payroll system and only need HRIS: ${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees, plus ${PRICING_LABELS.excess} per additional employee per month, with no setup fee. VAT excluded. No long-term contracts.`,
+          "url": "https://yahshuahris.com/pricing"
+        }
+      ],
       "publisher": {
         "@id": "https://yahshuahris.com/#organization"
       }

@@ -22,14 +22,39 @@ const EMPLOYEE_CAP = YAHSHUA_PRICING.employeeCap;
 const formatPHP = (price: number) =>
   new Intl.NumberFormat("en-PH", { style: "currency", currency: "PHP", minimumFractionDigits: 0, maximumFractionDigits: 0 }).format(price);
 
+const PRICING_RULES = [
+  {
+    title: "HRIS is complimentary with YAHSHUA One Payroll",
+    body: "Companies that subscribe to YAHSHUA One Payroll get YAHSHUA HRIS at no additional monthly subscription fee.",
+  },
+  {
+    title: "HRIS-only subscription",
+    body: `For companies that already have a payroll system and only need HRIS, the subscription is ${PRICING_LABELS.base} a month for up to ${EMPLOYEE_CAP} employees (${PRICING_LABELS.excess} per additional employee), with no setup fee.`,
+  },
+  {
+    title: "Upgrading from HRIS-only to YAHSHUA One Payroll",
+    body: `If an HRIS-only client later subscribes to YAHSHUA One Payroll, no additional monthly HRIS subscription fee applies. The one-time Payroll setup fee of ${PRICING_LABELS.setup} is charged.`,
+  },
+  {
+    title: "Both HRIS and YAHSHUA One Payroll",
+    body: `Companies that subscribe to both follow rule 1: HRIS comes at no additional monthly subscription cost. The one-time ${PRICING_LABELS.setup} setup fee covers full implementation, data migration, and dedicated onboarding training.`,
+  },
+  {
+    title: "Pricing questions and clarifications",
+    body: "For more information or clarification about our pricing, schedule a presentation meeting with one of our Sales Consultants.",
+  },
+];
+
 const faqs = [
   { q: "Is there really no credit card required for the free plan?", a: "Correct. The Freemium plan is free forever with no payment information needed. You can post jobs and screen applicants without spending anything." },
   { q: `What happens when I go over ${EMPLOYEE_CAP} employees?`, a: `An additional ${PRICING_LABELS.excess} per employee per month is added on top of the ${PRICING_LABELS.base} base rate. The calculator above shows your exact monthly cost as you type.` },
-  { q: "Is there a setup fee?", a: `Yes. There is a one-time setup fee of ${PRICING_LABELS.setup} which covers full implementation, data migration, and dedicated onboarding training. There are no other upfront costs after that.` },
+    { q: "Is there a setup fee?", a: `It depends on the plan. HRIS-only subscriptions for companies that already have a payroll system have no setup fee. When you subscribe to YAHSHUA One Payroll, with YAHSHUA HRIS included, there is a one-time setup fee of ${PRICING_LABELS.setup} which covers full implementation, data migration, and dedicated onboarding training. There are no other upfront costs after that.` },
   { q: "Can I upgrade from Freemium to the full plan anytime?", a: "Yes. You can upgrade at any time from within your account. All your existing data carries over instantly." },
   { q: "Is VAT included in the pricing shown?", a: "No. All prices shown are VAT excluded. The applicable VAT will be reflected in your invoice." },
-  { q: "Does YAHSHUA HRIS come with YAHSHUA One Payroll?", a: "Yes. Every YAHSHUA HRIS plan comes with YAHSHUA One Payroll at no extra charge. It computes BIR withholding tax, SSS, PhilHealth, and Pag-IBIG contributions and generates payslips, all included in your subscription." },
-  { q: "Is YAHSHUA HRIS a good fit for a company with fewer than 50 employees?", a: "It can be, if you want hiring, DOLE reports, performance evaluation, and payroll in one plan. The price is a flat PHP 7,000 a month (VAT excluded) for up to 100 employees, plus a one-time PHP 35,000 setup fee that covers implementation, data migration, and onboarding training. That flat rate means a very small team can pay more per employee than under per-employee pricing. As of November 2026, GreatDay HR lists PHP 77 per employee with a 50-license minimum, about PHP 3,850 a month, which costs less below roughly 91 employees. You can try YAHSHUA HRIS first: the free plan covers job posting and applicant screening, and the 30-day trial covers all HRIS modules." },
+  { q: "Does YAHSHUA HRIS come with YAHSHUA One Payroll?", a: "Yes, by default. YAHSHUA HRIS is complimentary with a YAHSHUA One Payroll subscription, so the plan above includes both. YAHSHUA One Payroll computes BIR withholding tax, SSS, PhilHealth, and Pag-IBIG contributions and generates payslips." },
+  { q: "Can I subscribe to HRIS without YAHSHUA One Payroll?", a: `Yes, if you already have a payroll system and only need HRIS. The HRIS-only subscription is ${PRICING_LABELS.base} a month for up to ${EMPLOYEE_CAP} employees (${PRICING_LABELS.excess} per additional employee), with no setup fee.` },
+  { q: "What happens if I start with HRIS only and add YAHSHUA One Payroll later?", a: `No additional monthly HRIS subscription fee applies once you subscribe to YAHSHUA One Payroll, because HRIS is complimentary with it. The one-time Payroll setup fee of ${PRICING_LABELS.setup} is charged.` },
+  { q: "Is YAHSHUA HRIS a good fit for a company with fewer than 50 employees?", a: "It can be, if you want hiring, DOLE reports, performance evaluation, and payroll in one plan. The price is a flat PHP 7,000 a month (VAT excluded) for up to 100 employees, plus a one-time PHP 35,000 setup fee that covers implementation, data migration, and onboarding training. If you already have a payroll system and only need HRIS, the HRIS-only subscription is the same monthly price with no setup fee. That flat rate means a very small team can pay more per employee than under per-employee pricing. As of November 2026, GreatDay HR lists PHP 77 per employee with a 50-license minimum, about PHP 3,850 a month, which costs less below roughly 91 employees. You can try YAHSHUA HRIS first: the free plan covers job posting and applicant screening, and the 30-day trial covers all HRIS modules." },
   { q: "Can I see the full platform before subscribing?", a: "Yes. Sign up for the 30-day free trial of YAHSHUA HRIS, or book a free demo and we will walk you through YAHSHUA HRIS and the built-in payroll tools in full. After the 30 days, your account reverts to the Freemium plan unless you upgrade." },
 ];
 
@@ -67,7 +92,7 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                   <span className="text-primary">No surprises.</span>
                 </h1>
                 <p className="text-base md:text-lg text-gray-500 max-w-xl mx-auto leading-relaxed">
-                  One plan. Complete HR management. YAHSHUA One Payroll included. No long-term contracts. Cancel anytime.
+                  Complete HR management with YAHSHUA One Payroll included, or HRIS on its own if you already have a payroll system. No long-term contracts. Cancel anytime.
                 </p>
               </ScrollFadeIn>
             </div>
@@ -201,10 +226,10 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                       {/* Setup fee */}
                       <div className="rounded-lg p-4 mb-6 text-sm" style={{ background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.08)" }}>
                         <div className="flex items-center justify-between mb-1">
-                          <p className="font-semibold text-gray-700">One-time setup</p>
+                          <p className="font-semibold text-gray-700">One-time setup, with Payroll</p>
                           <p className="font-bold text-gray-900">{formatPHP(SETUP_FEE)}</p>
                         </div>
-                        <p className="text-xs text-gray-400">Includes full implementation, data migration, and dedicated onboarding training</p>
+                        <p className="text-xs text-gray-400">Includes full implementation, data migration, and dedicated onboarding training. HRIS-only subscriptions have no setup fee.</p>
                       </div>
 
                       <div className="mb-6 space-y-4">
@@ -257,6 +282,40 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
             </div>
           </section>
 
+          {/* How pricing works */}
+          <section className="py-20" style={{ background: "#ffffff" }}>
+            <div className="lp-section-container">
+              <ScrollFadeIn className="text-center mb-12">
+                <span className="lp-section-label justify-center mb-5">HOW PRICING WORKS</span>
+                <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-3">HRIS with Payroll, or HRIS on its own.</h2>
+                <p className="text-gray-500 text-base max-w-md mx-auto">
+                  Five rules, so you know what you will pay before you talk to us.
+                </p>
+              </ScrollFadeIn>
+              <ScrollFadeIn delay={100}>
+                <ol className="max-w-3xl mx-auto space-y-4">
+                  {PRICING_RULES.map((rule, i) => (
+                    <li key={rule.title} className="lp-light-card p-6 flex items-start gap-4">
+                      <span className="shrink-0 w-8 h-8 rounded-full bg-primary text-navy text-sm font-bold flex items-center justify-center">{i + 1}</span>
+                      <div>
+                        <h3 className="text-base font-semibold text-gray-900 mb-1">{rule.title}</h3>
+                        <p className="text-sm text-gray-600 leading-relaxed">
+                          {rule.body}
+                          {i === PRICING_RULES.length - 1 && (
+                            <>
+                              {" "}
+                              <a href="https://calendly.com/clientrelations-abba/presentation?utm_source=website&utm_medium=web&utm_campaign=hris_2026" target="_blank" rel="noopener noreferrer" className="font-semibold text-gray-800 underline hover:text-primary transition-colors">Book a presentation</a>.
+                            </>
+                          )}
+                        </p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </ScrollFadeIn>
+            </div>
+          </section>
+
           {/* Pricing breakdown table */}
           <section className="py-20" style={{ background: "#ffffff" }}>
             <div className="lp-section-container">
@@ -273,7 +332,7 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                   {[
                     { range: "Up to 100 employees", rate: "₱7,000", sub: "flat monthly rate" },
                     { range: "101+ employees", rate: "₱60", sub: "per employee/month added" },
-                    { range: "One-time setup", rate: "₱35,000", sub: "implementation and training" },
+                    { range: "One-time setup", rate: "₱35,000", sub: "with Payroll. None for HRIS-only" },
                   ].map((tier, i) => (
                     <div key={i} className="lp-light-card p-6 text-center">
                       <p className="text-xs font-semibold uppercase tracking-[0.1em] text-gray-400 mb-3">{tier.range}</p>
@@ -305,7 +364,7 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                     </table>
                   </div>
                   <p className="text-center text-xs text-gray-400 mt-3">
-                    Hiring, DOLE reports, performance evaluation, and YAHSHUA One Payroll are included. The one-time setup fee is not included in the monthly figures. VAT excluded. The per-employee figure is the monthly total divided by team size.
+                    Hiring, DOLE reports, performance evaluation, and YAHSHUA One Payroll are included. The one-time setup fee that comes with YAHSHUA One Payroll is not included in the monthly figures. HRIS-only subscriptions have none. VAT excluded. The per-employee figure is the monthly total divided by team size.
                   </p>
                 </div>
                 <p className="text-center text-sm text-gray-400 mt-6">

@@ -26,7 +26,7 @@ export const hrisPricingFaqs = [
   },
   {
     q: "Does YAHSHUA HRIS charge per employee?",
-    a: "Not up to 100 employees. The plan is ₱7,000 a month flat for up to 100 employees, then ₱60 per additional employee per month, plus a one-time ₱35,000 setup fee that covers implementation, data migration, and onboarding training. Prices exclude 12% VAT. YAHSHUA One Payroll is included, and a free plan for job posting and applicant screening is available.",
+    a: "Not up to 100 employees. The plan is ₱7,000 a month flat for up to 100 employees, then ₱60 per additional employee per month, plus a one-time ₱35,000 setup fee that covers implementation, data migration, and onboarding training. HRIS-only subscriptions for companies that already have a payroll system have no setup fee. Prices exclude 12% VAT. YAHSHUA One Payroll is included, and a free plan for job posting and applicant screening is available.",
   },
   {
     q: "Is YAHSHUA HRIS the cheapest HRIS in the Philippines?",
@@ -78,7 +78,7 @@ const yearOneRows: string[][] = [
 const publishedRows: string[][] = [
   ["Timekeep", "₱999 a month for 10 employees, then ₱49 per additional employee; all features included", "Payroll, attendance, schedules, leave, compliance", "Published", "Nov 25, 2026"],
   ["GreatDay HR", "₱77 per employee a month (Basic Starter); 50-license minimum", "HRIS and payroll; GreatDay says prices are changing", "Published for the starter; higher tiers by quote", "Nov 25, 2026"],
-  ["YAHSHUA HRIS and Payroll", "₱7,000 a month flat for up to 100 employees, then ₱60 per employee; ₱35,000 one-time setup; VAT excluded", "HRIS, hiring, performance, DOLE module, payroll included", "Published", "Nov 25, 2026"],
+  ["YAHSHUA HRIS and Payroll", "₱7,000 a month flat for up to 100 employees, then ₱60 per employee; ₱35,000 one-time setup with Payroll, none for HRIS-only; VAT excluded", "HRIS, hiring, performance, DOLE module, payroll included", "Published", "Nov 25, 2026"],
   ["KAMI Workforce", "Lite ₱2,500 a month plus ₱120 per person, Plus ₱3,500 plus ₱180, Super ₱5,500 plus ₱280, all billed annually; onboarding packages ₱25,000 to ₱60,000", "Lite covers core HR, attendance, payroll, and benefits; performance is in Super", "Published", "Nov 25, 2026"],
   ["ElevenOS", "Growth ₱2,490 a month plus ₱129 per active employee; Business ₱4,490 plus ₱219; one-time setup ₱9,990 (Growth) or ₱19,990 (Business); 10-employee minimum; taxes excluded", "Growth is HR, attendance, and payroll; recruitment and performance reviews are in Business", "Published", "Nov 25, 2026"],
   ["WORKSPHR", "₱79 (Starter, up to 25 employees), ₱149 (Growth), ₱219 (Pro) per employee a month; implementation ₱15,000 (Starter) or ₱45,000 (Pro), waived on contract lock-in; VAT excluded", "HR and payroll", "Published", "Oct 15, 2026 (Starter re-confirmed Nov 25)"],
@@ -288,7 +288,7 @@ const HrisPricingPhilippinesArticle = () => {
               {/* YAHSHUA section */}
               <h2 style={h2}>Where YAHSHUA HRIS Fits</h2>
               <p style={{ marginBottom: "1rem" }}>
-                YAHSHUA HRIS is ₱{YAHSHUA_PRICING.basePrice.toLocaleString("en-US")} a month flat for up to {YAHSHUA_PRICING.employeeCap} employees, ₱{YAHSHUA_PRICING.excessRatePerEmployee} per additional employee, plus a one-time ₱{YAHSHUA_PRICING.setupFee.toLocaleString("en-US")} setup fee covering implementation, data migration, and onboarding training. YAHSHUA One Payroll is included, with BIR, SSS, PhilHealth, and Pag-IBIG computations and payslips. A guided DOLE module, job posting and applicant screening, onboarding and 201 files, and performance evaluations are part of the same plan. Attendance and overtime tracking are handled in YAHSHUA One Payroll. A free plan for job posting and applicant screening is available. Prices exclude 12% VAT, and there is no long-term contract.
+                YAHSHUA HRIS is ₱{YAHSHUA_PRICING.basePrice.toLocaleString("en-US")} a month flat for up to {YAHSHUA_PRICING.employeeCap} employees, ₱{YAHSHUA_PRICING.excessRatePerEmployee} per additional employee, plus a one-time ₱{YAHSHUA_PRICING.setupFee.toLocaleString("en-US")} setup fee covering implementation, data migration, and onboarding training. YAHSHUA One Payroll is included, with BIR, SSS, PhilHealth, and Pag-IBIG computations and payslips. A guided DOLE module, job posting and applicant screening, onboarding and 201 files, and performance evaluations are part of the same plan. Attendance and overtime tracking are handled in YAHSHUA One Payroll. A free plan for job posting and applicant screening is available. Prices exclude 12% VAT, and there is no long-term contract. HRIS-only subscriptions for companies that already have a payroll system have no setup fee.
               </p>
               <p style={{ marginBottom: "2.5rem", fontSize: "0.9rem" }}>
                 See the <Link href="/pricing" style={link}>pricing page</Link>, or the side-by-side pages for <Link href="/vs-sprout" style={link}>Sprout</Link> and <Link href="/vs-greatday" style={link}>GreatDay</Link>. Our <Link href="/how-we-compare" style={link}>comparison hub</Link> lists the claims we have verified and the date we checked them.

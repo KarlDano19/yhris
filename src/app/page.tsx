@@ -93,7 +93,7 @@ const jsonLd = {
           "unitText": "month",
           "valueAddedTaxIncluded": false
         },
-        "description": `${PRICING_LABELS.base}/month flat for up to ${YAHSHUA_PRICING.employeeCap} employees, plus ${PRICING_LABELS.excess} per additional employee per month. One-time ${PRICING_LABELS.setup} setup fee covering implementation, data migration, and training. VAT excluded. YAHSHUA One Payroll included. No long-term contracts.`,
+        "description": `${PRICING_LABELS.base}/month flat for up to ${YAHSHUA_PRICING.employeeCap} employees, plus ${PRICING_LABELS.excess} per additional employee per month. One-time ${PRICING_LABELS.setup} setup fee covering implementation, data migration, and training. VAT excluded. YAHSHUA One Payroll included. No long-term contracts. HRIS-only subscriptions for companies that already have a payroll system have no setup fee.`,
         "url": "https://yahshuahris.com/pricing"
       },
       "publisher": {

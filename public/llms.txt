@@ -1,6 +1,6 @@
 # YAHSHUA HRIS
 
-> YAHSHUA HRIS is a Philippine HR management system for small and mid-sized businesses, built by The ABBA Initiative, the company that also builds YAHSHUA One. It covers hiring, onboarding, performance, DOLE compliance, and payroll integration. Sold as one bundle, YAHSHUA HRIS and Payroll: flat pricing at PHP 7,000/month (VAT excluded) for up to 100 employees, YAHSHUA One Payroll included, no long-term contracts.
+> YAHSHUA HRIS is a Philippine HR management system for small and mid-sized businesses, built by The ABBA Initiative, the company that also builds YAHSHUA One. It covers hiring, onboarding, performance, DOLE compliance, and payroll integration. Sold as YAHSHUA HRIS and Payroll: flat pricing at PHP 7,000/month (VAT excluded) for up to 100 employees, YAHSHUA One Payroll included (YAHSHUA HRIS is complimentary with a YAHSHUA One Payroll subscription), no long-term contracts. Companies that already have a payroll system can subscribe to HRIS only, at the same monthly price with no setup fee.
 
 ## What It Does
 
@@ -53,8 +53,11 @@ Del Monte Philippines Inc., DTI Region X, University of St. La Salle - Bacolod, 
 
 - PHP 7,000/month flat for up to 100 employees (VAT excluded)
 - PHP 60 per additional employee per month beyond 100
-- One-time PHP 35,000 setup fee (implementation, data migration, onboarding training)
+- One-time PHP 35,000 setup fee when subscribing with YAHSHUA One Payroll (implementation, data migration, onboarding training)
 - YAHSHUA One Payroll included at no extra charge
+- HRIS-only subscription, for companies that already have a payroll system: PHP 7,000/month for up to 100 employees, PHP 60 per additional employee, no setup fee
+- An HRIS-only client who later subscribes to YAHSHUA One Payroll pays no additional monthly HRIS fee, only the one-time Payroll setup fee
+- Pricing questions: schedule a presentation with a Sales Consultant at https://calendly.com/clientrelations-abba/presentation
 - No long-term contracts, cancel anytime
 - Free-forever Freemium plan (job posting and applicant screening), no credit card required
 - 30-day free trial of the YAHSHUA HRIS modules with self-serve sign-up (no demo needed); the account then reverts to the free plan unless you upgrade

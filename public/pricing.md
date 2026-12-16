@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-16
 
-YAHSHUA HRIS and YAHSHUA One Payroll are sold as one bundle. Every plan includes both.
+YAHSHUA HRIS is complimentary with a YAHSHUA One Payroll subscription, so the standard plan includes both. Companies that already have a payroll system can subscribe to HRIS on its own (see the HRIS-Only Plan).
 
 ## Freemium Plan
 
@@ -14,7 +14,7 @@ YAHSHUA HRIS and YAHSHUA One Payroll are sold as one bundle. Every plan includes
 
 - Price: PHP 7,000/month flat for up to 100 employees
 - Additional employees: PHP 60 per employee per month beyond 100
-- Setup fee: PHP 35,000, one time (covers full implementation, data migration, and dedicated onboarding training)
+- Setup fee: PHP 35,000, one time, charged with YAHSHUA One Payroll (covers full implementation, data migration, and dedicated onboarding training)
 - VAT: excluded from all prices shown; applicable VAT appears on your invoice
 - Billing: Monthly, no long-term contract required, cancel anytime
 - Trial: 30-day free trial of the YAHSHUA HRIS modules, self-serve sign-up at https://yahshuahris.com/register (no demo needed). After 30 days the account reverts to the free plan unless you upgrade.
@@ -30,6 +30,22 @@ YAHSHUA HRIS and YAHSHUA One Payroll are sold as one bundle. Every plan includes
   - YAHSHUA One Payroll: automated BIR withholding tax, SSS, PhilHealth, and Pag-IBIG computation, payslip generation
   - Attendance and overtime tracking in YAHSHUA One Payroll
   - Single sign-on between YAHSHUA HRIS and YAHSHUA One Payroll, with employee data syncing from Payroll into HRIS
+
+## HRIS-Only Plan (companies with an existing payroll system)
+
+- Price: PHP 7,000/month for up to 100 employees
+- Additional employees: PHP 60 per employee per month beyond 100
+- Setup fee: none
+- For companies that already have a payroll system and only need HRIS. Includes the HRIS modules listed above, without YAHSHUA One Payroll.
+- VAT: excluded; billing monthly, no long-term contract
+
+## How Pricing Works
+
+1. HRIS is complimentary with YAHSHUA One Payroll: companies that subscribe to YAHSHUA One Payroll get YAHSHUA HRIS at no additional monthly subscription fee.
+2. HRIS-only subscription: for companies that already have a payroll system and only need HRIS, PHP 7,000 per month for up to 100 employees, with no setup fee.
+3. Upgrading from HRIS-only to YAHSHUA One Payroll: no additional monthly HRIS subscription fee applies; the one-time Payroll setup fee of PHP 35,000 is charged.
+4. Both HRIS and YAHSHUA One Payroll: follows rule 1, with HRIS provided at no additional monthly subscription cost.
+5. Pricing questions: schedule a presentation meeting with one of our Sales Consultants: https://calendly.com/clientrelations-abba/presentation
 
 ## Example Monthly Costs (VAT excluded)
 
@@ -48,7 +64,7 @@ YAHSHUA HRIS and YAHSHUA One Payroll are sold as one bundle. Every plan includes
 ## What's Always Included (All Paid Plans)
 
 - DOLE compliance module (no add-on required)
-- YAHSHUA One Payroll (no separate subscription)
+- YAHSHUA One Payroll (no separate subscription), except on the HRIS-only plan
 - SOC2 Type 2 certified infrastructure
 - ISO 27001 certified infrastructure
 - GDPR compliant data handling
