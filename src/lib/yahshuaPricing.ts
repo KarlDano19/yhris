@@ -10,9 +10,10 @@ export const YAHSHUA_PRICING = {
   basePrice: 7000,
   employeeCap: 100,
   excessRatePerEmployee: 60,
+  setupFee: 35000,
   vatRate: 0.12,
   currency: "PHP",
-  lastVerified: "2026-11-11",
+  lastVerified: "2026-12-16",
 } as const;
 
 const fmtPHP = (n: number) => `PHP ${n.toLocaleString("en-US")}`;
@@ -20,6 +21,7 @@ const fmtPHP = (n: number) => `PHP ${n.toLocaleString("en-US")}`;
 export const PRICING_LABELS = {
   base: fmtPHP(YAHSHUA_PRICING.basePrice),
   excess: fmtPHP(YAHSHUA_PRICING.excessRatePerEmployee),
+  setup: fmtPHP(YAHSHUA_PRICING.setupFee),
 } as const;
 
 export const calculateMonthly = (employees: number) => {

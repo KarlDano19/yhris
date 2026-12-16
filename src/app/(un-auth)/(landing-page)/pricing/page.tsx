@@ -10,20 +10,20 @@ import { YAHSHUA_PRICING, PRICING_LABELS } from '@/lib/yahshuaPricing';
 import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/ogImage';
 
 export const metadata = {
-  title: 'YAHSHUA HRIS Pricing: ₱7,000/Month, No Setup Fee',
-  description: '₱7,000 a month for up to 100 employees, then ₱60 per extra employee. No setup fee. YAHSHUA One Payroll included. Prices exclude VAT.',
+  title: 'YAHSHUA HRIS Pricing: ₱7,000/Month + ₱35,000 One-Time Setup',
+  description: '₱7,000 a month for up to 100 employees, then ₱60 per extra employee, plus a one-time ₱35,000 setup fee. YAHSHUA One Payroll included. Prices exclude VAT.',
   openGraph: {
     images: OG_IMAGES,
-    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month, No Setup Fee',
-    description: '₱7,000 a month for up to 100 employees, then ₱60 per extra employee. No setup fee. YAHSHUA One Payroll included. Prices exclude VAT.',
+    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month + ₱35,000 One-Time Setup',
+    description: '₱7,000 a month for up to 100 employees, then ₱60 per extra employee, plus a one-time ₱35,000 setup fee. YAHSHUA One Payroll included. Prices exclude VAT.',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     images: TWITTER_IMAGES,
     card: 'summary_large_image',
-    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month, No Setup Fee',
-    description: '₱7,000 a month for up to 100 employees. No setup fee. YAHSHUA One Payroll included.',
+    title: 'YAHSHUA HRIS Pricing: ₱7,000/Month + ₱35,000 One-Time Setup',
+    description: '₱7,000 a month for up to 100 employees, plus a one-time ₱35,000 setup fee. YAHSHUA One Payroll included.',
   },
   alternates: {
     canonical: 'https://yahshuahris.com/pricing'
@@ -52,7 +52,7 @@ const jsonLd = {
           "priceCurrency": YAHSHUA_PRICING.currency,
           "unitText": "month"
         },
-        "description": `${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees, plus ${PRICING_LABELS.excess} per additional employee per month. No setup fee. VAT excluded. YAHSHUA One Payroll included. No long-term contracts.`,
+        "description": `${PRICING_LABELS.base}/month for up to ${YAHSHUA_PRICING.employeeCap} employees, plus ${PRICING_LABELS.excess} per additional employee per month and a one-time ${PRICING_LABELS.setup} setup fee. VAT excluded. YAHSHUA One Payroll included. No long-term contracts.`,
         "url": "https://yahshuahris.com/pricing"
       },
       "publisher": {

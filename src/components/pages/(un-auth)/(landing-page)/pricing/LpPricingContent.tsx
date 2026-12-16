@@ -16,6 +16,7 @@ interface LpPricingContentProps {
 
 const BASE_PRICE = YAHSHUA_PRICING.basePrice;
 const EXCESS_RATE = YAHSHUA_PRICING.excessRatePerEmployee;
+const SETUP_FEE = YAHSHUA_PRICING.setupFee;
 const EMPLOYEE_CAP = YAHSHUA_PRICING.employeeCap;
 
 const formatPHP = (price: number) =>
@@ -24,11 +25,11 @@ const formatPHP = (price: number) =>
 const faqs = [
   { q: "Is there really no credit card required for the free plan?", a: "Correct. The Freemium plan is free forever with no payment information needed. You can post jobs and screen applicants without spending anything." },
   { q: `What happens when I go over ${EMPLOYEE_CAP} employees?`, a: `An additional ${PRICING_LABELS.excess} per employee per month is added on top of the ${PRICING_LABELS.base} base rate. The calculator above shows your exact monthly cost as you type.` },
-  { q: "Is there a setup fee?", a: "No. There is no setup fee. Implementation, data migration, and onboarding training are included at no extra charge. You pay the monthly subscription only, and VAT is added on your invoice." },
+  { q: "Is there a setup fee?", a: `Yes. There is a one-time setup fee of ${PRICING_LABELS.setup} which covers full implementation, data migration, and dedicated onboarding training. There are no other upfront costs after that.` },
   { q: "Can I upgrade from Freemium to the full plan anytime?", a: "Yes. You can upgrade at any time from within your account. All your existing data carries over instantly." },
   { q: "Is VAT included in the pricing shown?", a: "No. All prices shown are VAT excluded. The applicable VAT will be reflected in your invoice." },
   { q: "Does YAHSHUA HRIS come with YAHSHUA One Payroll?", a: "Yes. Every YAHSHUA HRIS plan comes with YAHSHUA One Payroll at no extra charge. It computes BIR withholding tax, SSS, PhilHealth, and Pag-IBIG contributions and generates payslips, all included in your subscription." },
-  { q: "Is YAHSHUA HRIS a good fit for a company with fewer than 50 employees?", a: "It can be, if you want hiring, DOLE reports, performance evaluation, and payroll in one plan. The price is a flat PHP 7,000 a month (VAT excluded) for up to 100 employees, with no setup fee, and implementation, data migration, and onboarding training are free. That flat rate means a very small team can pay more per employee than under per-employee pricing. As of November 2026, GreatDay HR lists PHP 77 per employee with a 50-license minimum, about PHP 3,850 a month, which costs less below roughly 91 employees. You can try YAHSHUA HRIS first: the free plan covers job posting and applicant screening, and the 30-day trial covers all HRIS modules." },
+  { q: "Is YAHSHUA HRIS a good fit for a company with fewer than 50 employees?", a: "It can be, if you want hiring, DOLE reports, performance evaluation, and payroll in one plan. The price is a flat PHP 7,000 a month (VAT excluded) for up to 100 employees, plus a one-time PHP 35,000 setup fee that covers implementation, data migration, and onboarding training. That flat rate means a very small team can pay more per employee than under per-employee pricing. As of November 2026, GreatDay HR lists PHP 77 per employee with a 50-license minimum, about PHP 3,850 a month, which costs less below roughly 91 employees. You can try YAHSHUA HRIS first: the free plan covers job posting and applicant screening, and the 30-day trial covers all HRIS modules." },
   { q: "Can I see the full platform before subscribing?", a: "Yes. Sign up for the 30-day free trial of YAHSHUA HRIS, or book a free demo and we will walk you through YAHSHUA HRIS and the built-in payroll tools in full. After the 30 days, your account reverts to the Freemium plan unless you upgrade." },
 ];
 
@@ -200,10 +201,10 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                       {/* Setup fee */}
                       <div className="rounded-lg p-4 mb-6 text-sm" style={{ background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.08)" }}>
                         <div className="flex items-center justify-between mb-1">
-                          <p className="font-semibold text-gray-700">Setup fee</p>
-                          <p className="font-bold text-gray-900">None</p>
+                          <p className="font-semibold text-gray-700">One-time setup</p>
+                          <p className="font-bold text-gray-900">{formatPHP(SETUP_FEE)}</p>
                         </div>
-                        <p className="text-xs text-gray-400">Implementation, data migration, and onboarding training are included</p>
+                        <p className="text-xs text-gray-400">Includes full implementation, data migration, and dedicated onboarding training</p>
                       </div>
 
                       <div className="mb-6 space-y-4">
@@ -272,7 +273,7 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                   {[
                     { range: "Up to 100 employees", rate: "₱7,000", sub: "flat monthly rate" },
                     { range: "101+ employees", rate: "₱60", sub: "per employee/month added" },
-                    { range: "Setup fee", rate: "₱0", sub: "no one-time charge" },
+                    { range: "One-time setup", rate: "₱35,000", sub: "implementation and training" },
                   ].map((tier, i) => (
                     <div key={i} className="lp-light-card p-6 text-center">
                       <p className="text-xs font-semibold uppercase tracking-[0.1em] text-gray-400 mb-3">{tier.range}</p>
@@ -304,7 +305,7 @@ const LpPricingContent = ({ isLoggedIn }: LpPricingContentProps) => {
                     </table>
                   </div>
                   <p className="text-center text-xs text-gray-400 mt-3">
-                    Hiring, DOLE reports, performance evaluation, and YAHSHUA One Payroll are included. No setup fee. VAT excluded. The per-employee figure is the monthly total divided by team size.
+                    Hiring, DOLE reports, performance evaluation, and YAHSHUA One Payroll are included. The one-time setup fee is not included in the monthly figures. VAT excluded. The per-employee figure is the monthly total divided by team size.
                   </p>
                 </div>
                 <p className="text-center text-sm text-gray-400 mt-6">

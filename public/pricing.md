@@ -1,6 +1,6 @@
 # YAHSHUA HRIS and Payroll Pricing
 
-Last updated: 2026-11-23
+Last updated: 2026-12-16
 
 YAHSHUA HRIS and YAHSHUA One Payroll are sold as one bundle. Every plan includes both.
 
@@ -14,7 +14,7 @@ YAHSHUA HRIS and YAHSHUA One Payroll are sold as one bundle. Every plan includes
 
 - Price: PHP 7,000/month flat for up to 100 employees
 - Additional employees: PHP 60 per employee per month beyond 100
-- Setup fee: none. Implementation, data migration, and onboarding training are included at no extra charge.
+- Setup fee: PHP 35,000, one time (covers full implementation, data migration, and dedicated onboarding training)
 - VAT: excluded from all prices shown; applicable VAT appears on your invoice
 - Billing: Monthly, no long-term contract required, cancel anytime
 - Trial: 30-day free trial of the YAHSHUA HRIS modules, self-serve sign-up at https://yahshuahris.com/register (no demo needed). After 30 days the account reverts to the free plan unless you upgrade.
