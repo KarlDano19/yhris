@@ -161,7 +161,7 @@ const Holidays2027Article = () => {
                 Three regular holidays (Labor Day on May 1, Independence Day on June 12 and Christmas Day on December 25) and three special non-working days (Chinese New Year on February 6, Black Saturday on March 27 and Ninoy Aquino Day on August 21) land on a Saturday in 2027. No holiday falls on a Sunday.
               </p>
               <p style={{ marginBottom: "1rem" }}>
-                For employees who work Monday to Saturday, a Saturday holiday is an ordinary working-day holiday. For employees on a Monday to Friday schedule, Saturday is the rest day, so a holiday that day is a holiday on a rest day, and the rest day rates apply if they work. Here is what an employee on the current{" "}
+                For employees who work Monday to Saturday, a Saturday holiday is an ordinary working-day holiday. For employees on a Monday to Friday schedule, Saturday is the rest day, so a holiday that day is a holiday on a rest day, and the rest day rates apply if they work, as set out in our <Link href="/blog/rest-day-overtime-rdot-computation-philippines" style={link}>RDOT computation guide</Link>. Here is what an employee on the current{" "}
                 <Link href="/blog/ncr-minimum-wage-2026" style={link}>NCR minimum wage</Link> of ₱755 a day earns (hourly rate ₱94.375):
               </p>
               <div style={tableWrap}>
@@ -294,6 +294,11 @@ const Holidays2027Article = () => {
                 <li>
                   <Link href="/blog/philippine-payroll-compliance-calendar-2027" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     Philippine Payroll Compliance Calendar 2027: Every Employer Deadline →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/rest-day-overtime-rdot-computation-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    RDOT Computation: Rest Day Overtime Rate and Examples →
                   </Link>
                 </li>
               </ul>

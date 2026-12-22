@@ -283,6 +283,11 @@ const ThirteenthMonthReportArticle = () => {
                     Philippine Payroll Compliance Calendar 2027: Every Employer Deadline →
                   </Link>
                 </li>
+                <li>
+                  <Link href="/blog/paano-mag-compute-13th-month-pay-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Paano Mag-compute ng 13th Month Pay 2026: 6 na Halimbawa →
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>

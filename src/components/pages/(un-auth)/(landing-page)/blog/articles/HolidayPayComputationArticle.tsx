@@ -301,7 +301,8 @@ const HolidayPayComputationArticle = () => {
                 <Link href="/blog/night-differential-holiday-pay-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>
                   night differential and holiday pay stacking
                 </Link>{" "}
-                for the exact math when night shifts, rest days, and overtime overlap with a holiday.
+                for the exact math when night shifts, rest days, and overtime overlap with a holiday. For overtime on an ordinary rest day with no holiday, see our{" "}
+                <Link href="/blog/rest-day-overtime-rdot-computation-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>RDOT computation guide</Link>.
               </p>
 
               {/* YAHSHUA CTA callout */}
@@ -372,6 +373,11 @@ const HolidayPayComputationArticle = () => {
                 <li>
                   <Link href="/blog/ncr-minimum-wage-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     NCR Minimum Wage 2026: Wage Order NCR-28 and the ₱755 Rate →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/rest-day-overtime-rdot-computation-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    RDOT Computation: Rest Day Overtime Rate and Examples →
                   </Link>
                 </li>
               </ul>
