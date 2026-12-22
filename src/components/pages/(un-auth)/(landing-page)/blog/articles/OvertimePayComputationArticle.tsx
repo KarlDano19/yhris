@@ -182,7 +182,7 @@ const OvertimePayComputationArticle = () => {
                 ]}
               />
               <p style={{ fontSize: "0.85rem", color: "#6b7280", marginBottom: "2.5rem" }}>
-                Computed from the unrounded hourly rates of ₱94.375 and ₱89.75. For other regions, start from the daily rate in our <Link href="/blog/minimum-wage-philippines-2026-by-region" style={link}>minimum wage by region guide</Link>.
+                Computed from the unrounded hourly rates of ₱94.375 and ₱89.75. For other regions, start from the daily rate in our <Link href="/blog/minimum-wage-philippines-2026-by-region" style={link}>minimum wage by region guide</Link>. For a Tagalog version with the same rates, see <Link href="/blog/magkano-ang-overtime-pay-per-hour-2026" style={link}>Magkano ang overtime pay per hour?</Link>
               </p>
 
               {/* H2: Worked examples */}
@@ -308,6 +308,11 @@ const OvertimePayComputationArticle = () => {
                 <li>
                   <Link href="/blog/ncr-minimum-wage-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     Metro Manila Minimum Wage 2026: NCR-28 Rates →
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/magkano-ang-overtime-pay-per-hour-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Magkano ang Overtime Pay Per Hour? Paano Mag-compute (₱755) →
                   </Link>
                 </li>
                 <li>

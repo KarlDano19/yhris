@@ -354,6 +354,11 @@ const RestDayOvertimeRdotArticle = () => {
                     Metro Manila Minimum Wage 2026: NCR-28 Rates →
                   </Link>
                 </li>
+                <li>
+                  <Link href="/blog/magkano-ang-overtime-pay-per-hour-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Magkano ang Overtime Pay Per Hour? Paano Mag-compute (₱755) →
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>

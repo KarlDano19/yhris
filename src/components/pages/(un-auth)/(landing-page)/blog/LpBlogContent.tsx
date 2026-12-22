@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "magkano-ang-overtime-pay-per-hour-2026",
+    category: "Payroll Compliance",
+    title: "Magkano ang Overtime Pay Per Hour? Paano Mag-compute (₱755 sa Metro Manila, 2026)",
+    excerpt: "Daily rate ÷ 8 x rate ng araw x oras ng OT: ₱117.97 kada oras sa ordinaryong araw sa ₱755. Ang rate sa rest day at holiday, at anim na halimbawa.",
+    date: "December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "rest-day-overtime-rdot-computation-philippines",
     category: "Payroll Compliance",
     image: "/blog/rest-day-overtime-rdot-computation-philippines.png",
