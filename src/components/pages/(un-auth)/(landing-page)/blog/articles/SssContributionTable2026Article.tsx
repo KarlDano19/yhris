@@ -142,8 +142,8 @@ const SssContributionTable2026Article = () => {
                       { salary: "₱10,000", msc: "₱10,000", ee: "₱500", er: "₱1,000", ec: "₱10", total: "₱1,510" },
                       { salary: "₱15,000", msc: "₱15,000", ee: "₱750", er: "₱1,500", ec: "₱30", total: "₱2,280" },
                       { salary: "₱20,000", msc: "₱20,000", ee: "₱1,000", er: "₱2,000", ec: "₱30", total: "₱3,030" },
-                      { salary: "₱25,000", msc: "₱25,000", ee: "₱1,250 *", er: "₱2,530 *", ec: "₱30", total: "₱3,810 *" },
-                      { salary: "₱35,000 and above", msc: "₱35,000", ee: "₱1,750 *", er: "₱3,530 *", ec: "₱30", total: "₱5,310 *" },
+                      { salary: "₱25,000", msc: "₱25,000", ee: "₱1,250 *", er: "₱2,500 *", ec: "₱30", total: "₱3,780 *" },
+                      { salary: "₱35,000 and above", msc: "₱35,000", ee: "₱1,750 *", er: "₱3,500 *", ec: "₱30", total: "₱5,280 *" },
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
                         <td style={{ padding: "0.6rem 0.875rem", color: "#374151" }}>{row.salary}</td>

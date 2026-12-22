@@ -161,7 +161,7 @@ const GovernmentDeductionsBySalaryArticle = () => {
                   ["Employer rate", "10% of MSC plus EC", "2.5% of basic salary", "2% of pay"],
                   ["Salary base", "Total actual monthly remuneration, including the mandated cost-of-living allowance, placed in an MSC bracket", "Monthly basic salary", "Monthly compensation (Fund Salary)"],
                   ["Floor and ceiling", "MSC ₱5,000 to ₱35,000", "₱10,000 to ₱100,000", "Capped at ₱10,000"],
-                  ["Maximum per side", "₱1,750 (employee), ₱3,530 (employer)", "₱2,500", "₱200"],
+                  ["Maximum per side", "₱1,750 (employee), ₱3,500 plus ₱30 EC (employer)", "₱2,500", "₱200"],
                 ]}
               />
               <p style={{ fontSize: "0.85rem", color: "#6b7280", marginBottom: "2.5rem" }}>
