@@ -41,6 +41,8 @@ export const BLOG_COVERS = {
   'philippine-leave-entitlements-2027': { path: '/blog/philippine-leave-entitlements-2027.png', width: 1200, height: 628 },
   'paano-mag-compute-13th-month-pay-2026': { path: '/blog/paano-mag-compute-13th-month-pay-2026.png', width: 1200, height: 628 },
   'rest-day-overtime-rdot-computation-philippines': { path: '/blog/rest-day-overtime-rdot-computation-philippines.png', width: 1200, height: 628 },
+  'magkano-ang-overtime-pay-per-hour-2026': { path: '/blog/magkano-ang-overtime-pay-per-hour-2026.png', width: 1200, height: 628 },
+  'sss-philhealth-pagibig-deductions-by-salary-2026': { path: '/blog/sss-philhealth-pagibig-deductions-by-salary-2026.png', width: 1200, height: 628 },
 } as const;
 
 export type BlogCoverSlug = keyof typeof BLOG_COVERS;

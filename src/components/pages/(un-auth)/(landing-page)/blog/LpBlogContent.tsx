@@ -11,6 +11,7 @@ const posts: BlogPost[] = [
   {
     slug: "sss-philhealth-pagibig-deductions-by-salary-2026",
     category: "Payroll Compliance",
+    image: "/blog/sss-philhealth-pagibig-deductions-by-salary-2026.png",
     title: "SSS, PhilHealth and Pag-IBIG Deductions by Salary (2026): How Much Comes Out of Your Pay",
     excerpt: "On a ₱20,000 salary the employee pays ₱1,700 and the employer ₱2,730. Employee and employer shares at ten salary levels, the ceiling for each contribution, and three worked examples.",
     date: "December 2026",
@@ -19,6 +20,7 @@ const posts: BlogPost[] = [
   {
     slug: "magkano-ang-overtime-pay-per-hour-2026",
     category: "Payroll Compliance",
+    image: "/blog/magkano-ang-overtime-pay-per-hour-2026.png",
     title: "Magkano ang Overtime Pay Per Hour? Paano Mag-compute (₱755 sa Metro Manila, 2026)",
     excerpt: "Daily rate ÷ 8 x rate ng araw x oras ng OT: ₱117.97 kada oras sa ordinaryong araw sa ₱755. Ang rate sa rest day at holiday, at anim na halimbawa.",
     date: "December 2026",
