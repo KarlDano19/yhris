@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "sss-philhealth-pagibig-deductions-by-salary-2026",
+    category: "Payroll Compliance",
+    title: "SSS, PhilHealth and Pag-IBIG Deductions by Salary (2026): How Much Comes Out of Your Pay",
+    excerpt: "On a ₱20,000 salary the employee pays ₱1,700 and the employer ₱2,730. Employee and employer shares at ten salary levels, the ceiling for each contribution, and three worked examples.",
+    date: "December 2026",
+    readTime: "7 min read",
+  },
+  {
     slug: "magkano-ang-overtime-pay-per-hour-2026",
     category: "Payroll Compliance",
     title: "Magkano ang Overtime Pay Per Hour? Paano Mag-compute (₱755 sa Metro Manila, 2026)",

@@ -456,6 +456,11 @@ const SssContributionTable2026Article = () => {
               <p className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-3">Related Reading</p>
               <ul className="space-y-2">
                 <li>
+                  <Link href="/blog/sss-philhealth-pagibig-deductions-by-salary-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    SSS, PhilHealth and Pag-IBIG Deductions by Salary (2026) →
+                  </Link>
+                </li>
+                <li>
                   <Link href="/blog/ncr-minimum-wage-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     NCR Minimum Wage 2026: ₱755 Under Wage Order NCR-28 →
                   </Link>

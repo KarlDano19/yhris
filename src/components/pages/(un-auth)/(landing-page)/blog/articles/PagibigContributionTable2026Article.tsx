@@ -283,6 +283,11 @@ const PagibigContributionTable2026Article = () => {
               <p className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-3">Related Reading</p>
               <ul className="space-y-2">
                 <li>
+                  <Link href="/blog/sss-philhealth-pagibig-deductions-by-salary-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    SSS, PhilHealth and Pag-IBIG Deductions by Salary (2026) →
+                  </Link>
+                </li>
+                <li>
                   <Link href="/blog/philhealth-contribution-table-2026-philippines" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     PhilHealth Contribution Table 2026 →
                   </Link>
