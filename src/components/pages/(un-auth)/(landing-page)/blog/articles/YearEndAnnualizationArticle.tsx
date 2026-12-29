@@ -176,7 +176,7 @@ const YearEndAnnualizationArticle = () => {
                 <li style={{ marginBottom: "0.5rem" }}>For minimum wage earners: the statutory minimum wage plus their holiday pay, overtime pay, night shift differential, and hazard pay.</li>
               </ul>
               <p style={{ marginBottom: "2.5rem" }}>
-                For 2026, the employee shares are 5% of the Monthly Salary Credit for SSS (up to a ₱35,000 credit), 2.5% of monthly basic salary for PhilHealth (up to a ₱100,000 salary), and up to ₱200 a month for Pag-IBIG. Our <Link href="/blog/sss-contribution-table-2026-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>2026 contribution tables</Link> have the full brackets.
+                For 2026, the employee shares are 5% of the Monthly Salary Credit for SSS (up to a ₱35,000 credit), 2.5% of monthly basic salary for PhilHealth (up to a ₱100,000 salary), and up to ₱200 a month for Pag-IBIG. Our <Link href="/blog/sss-contribution-table-2026-philippines" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>2026 contribution tables</Link> have the full brackets, and our <Link href="/blog/sss-philhealth-pagibig-deductions-by-salary-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>deductions by salary guide</Link> shows the combined employee and employer amounts at ten salary levels.
               </p>
 
               {/* H2: Worked examples */}
