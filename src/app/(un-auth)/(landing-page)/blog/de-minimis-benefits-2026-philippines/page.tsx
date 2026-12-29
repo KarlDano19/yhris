@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import DeMinimisBenefitsArticle from "@/components/pages/(un-auth)/(landing-page)/blog/articles/DeMinimisBenefitsArticle";
 import PixelEvents from '@/components/PixelEvents';
 import { BLOG_DATES, blogIso } from '@/lib/blogDates';
+import { deMinimisFaqs } from '@/lib/blogFaqs';
 import { blogCoverImages, blogCoverTwitterImages, blogCoverUrl } from '@/lib/blogCovers';
 
 export const metadata: Metadata = {
@@ -62,48 +63,14 @@ const jsonLd = {
     {
       "@type": "FAQPage",
       "@id": "https://yahshuahris.com/blog/de-minimis-benefits-2026-philippines#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "When did the new de minimis benefit ceilings take effect?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "January 6, 2026, 15 days after Revenue Regulations No. 29-2025 was published, per the BIR's issuance dated December 22, 2025."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the rice subsidy now ₱2,500 per month?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. RR No. 29-2025 raised the tax-exempt rice subsidy ceiling from ₱2,000 to ₱2,500 per month."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are de minimis benefits part of the ₱90,000 tax-exempt cap?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No, not while they stay within their own ceilings. They only interact with the ₱90,000 cap on 13th month pay and other benefits when a specific de minimis benefit exceeds its individual ceiling; only that excess portion is added to the ₱90,000 bucket."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can an employer add new benefits to the de minimis list?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. The BIR's de minimis list is exclusive. A benefit not specifically enumerated under RR No. 2-98, as amended (including RR No. 29-2025), is taxable compensation for rank-and-file employees or a fringe benefit subject to fringe benefit tax for managerial and supervisory employees, regardless of how small its value."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do de minimis benefits affect SSS, PhilHealth, or Pag-IBIG contributions?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. De minimis benefits are excluded from the computation of SSS, PhilHealth, and Pag-IBIG contributions, and from the basic salary used to compute 13th month pay."
-          }
+      "mainEntity": deMinimisFaqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": f.a
         }
-      ]
+      }))
     },
     {
       "@type": "BreadcrumbList",

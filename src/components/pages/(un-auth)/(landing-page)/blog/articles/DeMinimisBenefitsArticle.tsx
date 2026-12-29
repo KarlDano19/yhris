@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import ScrollFadeIn from "@/components/pages/(un-auth)/(landing-page)/landing-page/components/ScrollFadeIn";
 import InlineDemoCta from "@/components/pages/(un-auth)/(landing-page)/blog/components/InlineDemoCta";
+import { deMinimisFaqs } from "@/lib/blogFaqs";
 
 const DeMinimisBenefitsArticle = () => {
   return (
@@ -63,6 +64,13 @@ const DeMinimisBenefitsArticle = () => {
                 Revenue Regulations No. 29-2025, issued by the BIR on December 22, 2025 and effective January 6, 2026, raised the non-taxable ceilings on 10 categories of de minimis benefits, including rice subsidy (₱2,000 to ₱2,500/month), clothing allowance (₱7,000 to ₱8,000/year), and employee achievement awards (₱10,000 to ₱12,000/year). These are increases to existing ceilings, not new benefit categories.
               </p>
 
+              {/* Verification callout */}
+              <div style={{ background: "rgba(255,193,7,0.06)", border: "1px solid rgba(255,193,7,0.25)", borderRadius: "12px", padding: "1.25rem 1.5rem", marginBottom: "1.5rem" }}>
+                <p style={{ margin: 0, fontSize: "0.9rem", color: "#374151" }}>
+                  <strong style={{ color: "hsl(38, 92%, 38%)" }}>Last verified: December 29, 2026</strong> against the text of Revenue Regulations No. 29-2025 as published by the BIR and BIR Revenue Memorandum Circular No. 50-2018. We found no BIR issuance after RR 29-2025 that changes these ceilings. Confirm with the BIR or a tax professional before finalizing payroll. This is not tax advice.
+                </p>
+              </div>
+
               {/* Disambiguation callout */}
               <div style={{ background: "rgba(255,193,7,0.06)", border: "1px solid rgba(255,193,7,0.25)", borderRadius: "12px", padding: "1.25rem 1.5rem", marginBottom: "2.5rem" }}>
                 <p style={{ margin: 0, fontSize: "0.9rem", color: "#374151" }}>
@@ -72,7 +80,7 @@ const DeMinimisBenefitsArticle = () => {
 
               {/* Intro */}
               <p style={{ fontSize: "1.125rem", color: "#374151", marginBottom: "2.5rem" }}>
-                De minimis benefits are facilities or privileges of relatively small value that employers give employees to promote health, goodwill, contentment, or efficiency, exempt from income tax, withholding tax on compensation, and fringe benefit tax as long as they stay within the BIR&apos;s prescribed limits. RR No. 29-2025 amends RR No. 2-98 (as previously amended) to update those ceilings for the first time since 2018&apos;s RR No. 11-2018, reflecting years of inflation the old limits had not kept pace with.
+                De minimis benefits are facilities or privileges of relatively small value that employers give employees to promote health, goodwill, contentment, or efficiency, exempt from income tax, withholding tax on compensation, and fringe benefit tax as long as they stay within the BIR&apos;s prescribed limits. RR No. 29-2025 amends RR No. 2-98 (as amended by RR No. 11-2018 and RR No. 4-2025). It is the first broad increase since 2018: RR No. 4-2025, effective February 2025, had changed only the clothing allowance (₱6,000 to ₱7,000) and allowed achievement awards to be paid in cash or gift certificates. The old limits had not kept pace with inflation.
               </p>
 
               {/* H2: comparison table */}
@@ -92,13 +100,13 @@ const DeMinimisBenefitsArticle = () => {
                     {[
                       { b: "Monetized unused vacation leave (private sector)", old: "10 days/year", now: "12 days/year" },
                       { b: "Medical cash allowance to dependents", old: "₱1,500/semester", now: "₱2,000/semester" },
-                      { b: "Rice subsidy", old: "₱2,000/month", now: "₱2,500/month" },
+                      { b: "Rice subsidy (cash, or one 50 kg sack of rice)", old: "₱2,000/month", now: "₱2,500/month" },
                       { b: "Uniform and clothing allowance", old: "₱7,000/year", now: "₱8,000/year" },
                       { b: "Actual medical assistance", old: "₱10,000/year", now: "₱12,000/year" },
                       { b: "Laundry allowance", old: "₱300/month", now: "₱400/month" },
                       { b: "Employee achievement awards", old: "₱10,000/year", now: "₱12,000/year" },
                       { b: "Christmas and major anniversary gifts", old: "₱5,000/year", now: "₱6,000/year" },
-                      { b: "Meal allowance, OT/night shift (minimum wage earners)", old: "25% of basic min. wage", now: "30% of basic min. wage" },
+                      { b: "Daily meal allowance, overtime or night/graveyard shift", old: "25% of basic min. wage", now: "30% of basic min. wage" },
                       { b: "CBA and productivity incentives (combined)", old: "₱10,000/year", now: "₱12,000/year" },
                     ].map((row, i) => (
                       <tr key={i} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent" }}>
@@ -110,8 +118,11 @@ const DeMinimisBenefitsArticle = () => {
                   </tbody>
                 </table>
               </div>
-              <p style={{ marginBottom: "2.5rem", fontSize: "0.9rem", color: "#6b7280" }}>
+              <p style={{ marginBottom: "0.75rem", fontSize: "0.9rem", color: "#6b7280" }}>
                 Each ceiling applies independently. A ₱2,500/month rice subsidy fully used does not reduce how much clothing allowance or laundry allowance an employee can still receive tax-free.
+              </p>
+              <p style={{ marginBottom: "2.5rem", fontSize: "0.9rem", color: "#6b7280" }}>
+                Two conditions matter. Achievement awards qualify in cash, gift certificate or tangible property only under an established written plan that does not discriminate in favor of highly paid employees. The meal allowance is 30% of the basic minimum wage on a per region basis, per day: at the Metro Manila non-agriculture rate of ₱755 that is ₱226.50 a day, and it moves when the regional wage order changes.
               </p>
 
               {/* H2: what stayed the same */}
@@ -129,6 +140,7 @@ const DeMinimisBenefitsArticle = () => {
                 <li style={{ marginBottom: "0.5rem" }}>De minimis benefits are still not part of the basic salary used to compute 13th month pay.</li>
                 <li style={{ marginBottom: "0.5rem" }}>De minimis benefits are still excluded from SSS, PhilHealth, and Pag-IBIG contribution computations.</li>
                 <li style={{ marginBottom: "0.5rem" }}>The ₱90,000 annual cap on 13th month pay and other benefits is unchanged by RR No. 29-2025.</li>
+          <li style={{ marginBottom: "0.5rem" }}>Monetized vacation and sick leave credits of government officials and employees stay fully exempt.</li>
               </ul>
 
               {/* H2: excess mechanic */}
@@ -143,6 +155,53 @@ const DeMinimisBenefitsArticle = () => {
                 <p style={{ marginBottom: "0.5rem", fontSize: "0.9rem" }}>An employee receives a ₱9,000 annual clothing allowance (₱1,000 over the new ₱8,000 ceiling) and a ₱85,000 13th month pay, with no other benefits for the year.</p>
                 <p style={{ marginBottom: "0", fontSize: "0.9rem" }}>The ₱1,000 excess folds into &ldquo;other benefits&rdquo;: ₱85,000 + ₱1,000 = ₱86,000, still under the ₱90,000 cap, so the entire amount remains exempt. If the 13th month pay had instead been ₱89,500, the same ₱1,000 excess would push the total to ₱90,500, and ₱500 of that would be taxable.</p>
               </div>
+
+              {/* H2: tracker */}
+              <h2 style={{ fontSize: "1.5rem", fontWeight: "700", color: "#111827", marginTop: "3rem", marginBottom: "1rem" }}>
+                How to Track De Minimis Benefits Per Employee
+              </h2>
+              <p style={{ marginBottom: "1rem" }}>
+                The ceilings only help if each employee&apos;s benefits are compared with them, benefit by benefit and period by period, and any excess is moved into the ₱90,000 pool before year-end annualization. A simple ledger does it. Here is one employee in 2026, with the same amount paid every month, so the monthly and yearly comparisons agree:
+              </p>
+              <div style={{ overflowX: "auto", marginBottom: "1rem" }}>
+                <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.85rem" }}>
+                  <thead>
+                    <tr style={{ borderBottom: "2px solid rgba(0,0,0,0.1)" }}>
+                      <th style={{ textAlign: "left", padding: "0.6rem 0.75rem", color: "#6b7280", fontWeight: "600" }}>Benefit</th>
+                      <th style={{ textAlign: "left", padding: "0.6rem 0.75rem", color: "#6b7280", fontWeight: "600" }}>Ceiling</th>
+                      <th style={{ textAlign: "right", padding: "0.6rem 0.75rem", color: "#6b7280", fontWeight: "600" }}>Paid in 2026</th>
+                      <th style={{ textAlign: "right", padding: "0.6rem 0.75rem", color: "#6b7280", fontWeight: "600" }}>Within ceiling</th>
+                      <th style={{ textAlign: "right", padding: "0.6rem 0.75rem", color: "#6b7280", fontWeight: "600" }}>Excess</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      ["Rice subsidy", "₱2,500 a month", "₱36,000 (₱3,000 × 12)", "₱30,000", "₱6,000"],
+                      ["Uniform and clothing allowance", "₱8,000 a year", "₱8,000", "₱8,000", "₱0"],
+                      ["Christmas gift", "₱6,000 a year", "₱5,000", "₱5,000", "₱0"],
+                      ["Laundry allowance", "₱400 a month", "₱6,000 (₱500 × 12)", "₱4,800", "₱1,200"],
+                      ["Total excess to other benefits", "", "", "", "₱7,200"],
+                    ].map((row, i, arr) => (
+                      <tr key={i} style={{ borderBottom: "1px solid rgba(0,0,0,0.06)", background: i % 2 === 0 ? "rgba(255,193,7,0.03)" : "transparent", fontWeight: i === arr.length - 1 ? 700 : 400 }}>
+                        {row.map((c, j) => (
+                          <td key={j} style={{ padding: "0.6rem 0.75rem", color: j === 0 ? "#111827" : "#374151", textAlign: j >= 2 ? "right" : "left", whiteSpace: j >= 2 ? "nowrap" : "normal" }}>{c}</td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p style={{ marginBottom: "2.5rem" }}>
+                The ₱7,200 excess goes into the pool with 13th month pay. With a ₱40,000 13th month pay the pool is ₱47,200, under ₱90,000, so nothing becomes taxable. Tax only appears when 13th month pay, other bonuses and the excess together pass ₱90,000. Running this check each month shows the excess long before December annualization. Our <Link href="/blog/year-end-tax-annualization-philippines-2026" style={{ color: "hsl(var(--lp-primary))", fontWeight: 600 }}>year-end annualization guide</Link> covers the rest of the year-end steps.
+              </p>
+
+              {/* H2: not de minimis */}
+              <h2 style={{ fontSize: "1.5rem", fontWeight: "700", color: "#111827", marginTop: "3rem", marginBottom: "1rem" }}>
+                Which Allowances Are Not De Minimis?
+              </h2>
+              <p style={{ marginBottom: "2.5rem" }}>
+                The list is closed, so a benefit that is not on it is not de minimis, however small. A fixed transportation, mobile load or housing allowance is not among the items in the table above. Paid to a rank-and-file employee it is taxable compensation, and for managerial and supervisory employees it can be a fringe benefit subject to fringe benefit tax. A listed benefit that goes over its ceiling is treated differently: only the excess moves to other benefits.
+              </p>
 
               {/* YAHSHUA CTA callout */}
               <div style={{ background: "#FFFBF0", border: "1px solid rgba(255,193,7,0.25)", borderRadius: "16px", padding: "2rem", marginBottom: "3rem" }}>
@@ -161,59 +220,20 @@ const DeMinimisBenefitsArticle = () => {
               <h2 style={{ fontSize: "1.5rem", fontWeight: "700", color: "#111827", marginTop: "3rem", marginBottom: "1.5rem" }}>
                 Frequently Asked Questions
               </h2>
-
-              <div style={{ marginBottom: "2rem" }}>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: "700", color: "#111827", marginBottom: "0.5rem" }}>
-                  When did the new de minimis benefit ceilings take effect?
-                </h3>
-                <p>
-                  January 6, 2026, 15 days after Revenue Regulations No. 29-2025 was published, per the BIR&apos;s issuance dated December 22, 2025.
-                </p>
-              </div>
-
-              <div style={{ marginBottom: "2rem" }}>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: "700", color: "#111827", marginBottom: "0.5rem" }}>
-                  Is the rice subsidy now ₱2,500 per month?
-                </h3>
-                <p>
-                  Yes. RR No. 29-2025 raised the tax-exempt rice subsidy ceiling from ₱2,000 to ₱2,500 per month.
-                </p>
-              </div>
-
-              <div style={{ marginBottom: "2rem" }}>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: "700", color: "#111827", marginBottom: "0.5rem" }}>
-                  Are de minimis benefits part of the ₱90,000 tax-exempt cap?
-                </h3>
-                <p>
-                  No, not while they stay within their own ceilings. They only interact with the ₱90,000 cap on 13th month pay and other benefits when a specific de minimis benefit exceeds its individual ceiling; only that excess portion is added to the ₱90,000 bucket.
-                </p>
-              </div>
-
-              <div style={{ marginBottom: "2rem" }}>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: "700", color: "#111827", marginBottom: "0.5rem" }}>
-                  Can an employer add new benefits to the de minimis list?
-                </h3>
-                <p>
-                  No. The BIR&apos;s de minimis list is exclusive. A benefit not specifically enumerated under RR No. 2-98, as amended (including RR No. 29-2025), is taxable compensation for rank-and-file employees or a fringe benefit subject to fringe benefit tax for managerial and supervisory employees, regardless of how small its value.
-                </p>
-              </div>
-
-              <div style={{ marginBottom: "3rem" }}>
-                <h3 style={{ fontSize: "1.1rem", fontWeight: "700", color: "#111827", marginBottom: "0.5rem" }}>
-                  Do de minimis benefits affect SSS, PhilHealth, or Pag-IBIG contributions?
-                </h3>
-                <p>
-                  No. De minimis benefits are excluded from the computation of SSS, PhilHealth, and Pag-IBIG contributions, and from the basic salary used to compute 13th month pay.
-                </p>
-              </div>
+              {deMinimisFaqs.map((f, i) => (
+                <div key={f.q} style={{ marginBottom: i === deMinimisFaqs.length - 1 ? "3rem" : "2rem" }}>
+                  <h3 style={{ fontSize: "1.1rem", fontWeight: "700", color: "#111827", marginBottom: "0.5rem" }}>{f.q}</h3>
+                  <p>{f.a}</p>
+                </div>
+              ))}
 
               {/* Author */}
               <div style={{ borderTop: "1px solid rgba(0,0,0,0.07)", paddingTop: "2rem", marginTop: "2rem" }}>
                 <p style={{ color: "#9ca3af", fontSize: "0.85rem" }}>
-                  Written by <strong style={{ color: "#6b7280" }}>YAHSHUA HRIS Team</strong> · Published September 2026
+                  Written by <strong style={{ color: "#6b7280" }}>YAHSHUA HRIS Team</strong> · Published September 2026 · Updated December 2026
                 </p>
                 <p style={{ color: "#d1d5db", fontSize: "0.8rem", marginTop: "0.5rem" }}>
-                  Based on BIR Revenue Regulations No. 29-2025 (issued December 22, 2025, effective January 6, 2026, amending RR No. 2-98 as amended by RR No. 11-2018), Revenue Memorandum Circular No. 50-2018 on the treatment of excess de minimis benefits, and Section 32(B)(6)(d) of the National Internal Revenue Code. Verify current ceilings and treatment with the BIR or a tax professional before finalizing payroll and compensation policy decisions. This article does not constitute tax or legal advice.
+                  Based on BIR Revenue Regulations No. 29-2025 (issued December 22, 2025, effective January 6, 2026, amending RR No. 2-98 as amended by RR No. 11-2018 and RR No. 4-2025), Revenue Memorandum Circular No. 50-2018 on the treatment of excess de minimis benefits, and Section 32(B)(6)(d) of the National Internal Revenue Code. Verify current ceilings and treatment with the BIR or a tax professional before finalizing payroll and compensation policy decisions. This article does not constitute tax or legal advice.
                 </p>
               </div>
 
@@ -227,6 +247,11 @@ const DeMinimisBenefitsArticle = () => {
             <div className="rounded-xl p-6" style={{ background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.06)" }}>
               <p className="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-3">Related Reading</p>
               <ul className="space-y-2">
+                <li>
+                  <Link href="/blog/year-end-tax-annualization-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
+                    Year-End Tax Annualization 2026: How to Compute It, Plus BIR Form 2316 and 1604-C Deadlines →
+                  </Link>
+                </li>
                 <li>
                   <Link href="/blog/13th-month-pay-computation-philippines-2026" className="text-sm font-semibold" style={{ color: "hsl(var(--lp-primary))" }}>
                     13th Month Pay Computation 2026: Formula and Calculator →

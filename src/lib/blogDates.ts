@@ -24,7 +24,7 @@ export const BLOG_DATES = {
   'rest-day-overtime-rdot-computation-philippines': { published: '2026-12-14', modified: '2026-12-14' },
   'philippine-payroll-compliance-calendar-2027': { published: '2026-12-09', modified: '2026-12-09' },
   'philippine-holidays-2027-regular-special-days-pay': { published: '2026-12-02', modified: '2026-12-29' },
-  'de-minimis-benefits-2026-philippines': { published: '2026-09-16', modified: '2026-09-16' },
+  'de-minimis-benefits-2026-philippines': { published: '2026-09-16', modified: '2026-12-29' },
   'year-end-tax-annualization-philippines-2026': { published: '2026-10-01', modified: '2026-12-01' },
   'sss-philhealth-pagibig-late-remittance-penalties': { published: '2026-10-08', modified: '2026-11-25' },
   'overtime-pay-computation-philippines': { published: '2026-10-08', modified: '2026-12-14' },
