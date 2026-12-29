@@ -228,7 +228,7 @@ const PieceRatePakyawPayrollArticle = () => {
                   YAHSHUA One Payroll is included with YAHSHUA HRIS.
                 </p>
                 <p style={{ color: "#6b7280", marginBottom: "1.25rem", fontSize: "0.95rem" }}>
-                  Bring your piece-rate or pakyaw pay scheme to a demo and ask how it would run in payroll.
+                  Paying by units or by the job? Ask in a demo whether the piece-rate quantities in YAHSHUA One Payroll fit your scheme.
                 </p>
                 <Link href="/pricing" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:gap-3 transition-all">
                   See what is included <ArrowRight className="w-4 h-4" />
@@ -309,10 +309,10 @@ const PieceRatePakyawPayrollArticle = () => {
           <div className="lp-section-container max-w-3xl mx-auto text-center">
             <p className="text-xs font-semibold uppercase tracking-widest mb-4" style={{ color: "hsl(38, 92%, 38%)" }}>YAHSHUA HRIS</p>
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4" style={{ lineHeight: "1.3" }}>
-              Paying by output? Bring your scheme to a demo.
+              Paying by output? Ask if payroll fits your scheme.
             </h2>
             <p className="text-gray-500 text-base leading-relaxed mb-8 max-w-xl mx-auto">
-              YAHSHUA HRIS comes with YAHSHUA One Payroll. Book a free demo and walk through how your piece-rate or pakyaw arrangement would be handled in payroll.
+              YAHSHUA HRIS comes with YAHSHUA One Payroll. Book a free demo and ask whether its piece-rate quantities fit your piece-rate or pakyaw arrangement.
             </p>
             <a
               href="https://calendly.com/clientrelations-abba/presentation?utm_source=website&utm_medium=blog&utm_campaign=piece_rate_pakyaw_payroll"
