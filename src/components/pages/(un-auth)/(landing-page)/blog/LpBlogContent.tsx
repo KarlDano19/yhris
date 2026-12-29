@@ -15,6 +15,7 @@ const posts: BlogPost[] = [
     excerpt: "Output pay must still reach the minimum wage. Holiday pay is the average of the last seven actual workdays, and 13th month is total earnings divided by 12. Where pakyaw differs, with worked examples.",
     date: "December 2026",
     readTime: "8 min read",
+    image: "/blog/piece-rate-pakyaw-payroll-philippines.png",
   },
   {
     slug: "sss-philhealth-pagibig-deductions-by-salary-2026",

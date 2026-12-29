@@ -3,7 +3,7 @@ import PieceRatePakyawPayrollArticle from "@/components/pages/(un-auth)/(landing
 import PixelEvents from '@/components/PixelEvents';
 import { BLOG_DATES, blogIso } from '@/lib/blogDates';
 import { pieceRatePakyawFaqs } from '@/lib/blogFaqs';
-import { OG_IMAGES, TWITTER_IMAGES } from '@/lib/ogImage';
+import { blogCoverImages, blogCoverTwitterImages, blogCoverUrl } from '@/lib/blogCovers';
 
 const SLUG = 'piece-rate-pakyaw-payroll-philippines';
 const URL = `https://yahshuahris.com/blog/${SLUG}`;
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description: 'Piece-rate and pakyaw workers still get minimum wage and holiday pay. Piece-rate also gets 13th month pay. Formulas, worked examples and the Macasio ruling.',
   keywords: 'piece-rate and pakyaw payroll system philippines, piece rate pay philippines, pakyaw payroll, pakyaw worker benefits, piece rate 13th month pay, piece rate holiday pay computation, workers paid by results philippines, pakyaw vs piece rate, per piece sahod minimum wage',
   openGraph: {
-    images: OG_IMAGES,
+    images: blogCoverImages(SLUG),
     title: 'Piece-Rate and Pakyaw Payroll in the Philippines (2026): Minimum Wage, Holiday Pay and 13th Month',
     description: 'How to check the minimum wage on output pay, compute holiday pay from the last seven workdays, and compute 13th month pay for piece-rate and pakyaw workers.',
     type: 'article',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     authors: ['YAHSHUA HRIS Team'],
   },
   twitter: {
-    images: TWITTER_IMAGES,
+    images: blogCoverTwitterImages(SLUG),
     card: 'summary_large_image',
     title: 'Piece-Rate and Pakyaw Payroll in the Philippines (2026)',
     description: 'Piece-rate: 13th month = total output earnings ÷ 12. Holiday pay = average of the last 7 actual workdays. Pakyaw is treated differently for 13th month.',
@@ -42,7 +42,7 @@ const jsonLd = {
       "headline": "Piece-Rate and Pakyaw Payroll in the Philippines (2026): Minimum Wage, Holiday Pay and 13th Month",
       "description": "Workers paid by the piece or by the job must still receive the regional minimum wage for eight hours. Piece-rate holiday pay is the average of the last seven actual workdays, and 13th month pay is total output earnings divided by 12. Pakyaw workers paid a fixed amount for a specific job are exempt from 13th month pay under David v. Macasio.",
       "inLanguage": "en",
-      "image": "https://yahshuahris.com/preview-image.png",
+      "image": blogCoverUrl(SLUG),
       "datePublished": blogIso(BLOG_DATES[SLUG].published),
       "dateModified": blogIso(BLOG_DATES[SLUG].modified),
       "author": {
