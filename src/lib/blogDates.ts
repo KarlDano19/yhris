@@ -43,6 +43,7 @@ export const BLOG_DATES = {
   'pagibig-contribution-table-2026-philippines': { published: '2026-11-25', modified: '2026-11-25' },
   'magkano-ang-overtime-pay-per-hour-2026': { published: '2026-12-22', modified: '2026-12-22' },
   'sss-philhealth-pagibig-deductions-by-salary-2026': { published: '2026-12-22', modified: '2026-12-22' },
+  'piece-rate-pakyaw-payroll-philippines': { published: '2026-12-29', modified: '2026-12-29' },
 } as const;
 
 export type BlogSlug = keyof typeof BLOG_DATES;

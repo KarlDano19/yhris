@@ -9,6 +9,14 @@ import BlogFeaturedSection, { BlogPost, splitFeatured } from "@/components/pages
 // Newest first. Set `featured: true` on one post to pin it to the Featured slot.
 const posts: BlogPost[] = [
   {
+    slug: "piece-rate-pakyaw-payroll-philippines",
+    category: "Payroll Compliance",
+    title: "Piece-Rate and Pakyaw Payroll in the Philippines (2026): Minimum Wage, Holiday Pay and 13th Month",
+    excerpt: "Output pay must still reach the minimum wage. Holiday pay is the average of the last seven actual workdays, and 13th month is total earnings divided by 12. Where pakyaw differs, with worked examples.",
+    date: "December 2026",
+    readTime: "8 min read",
+  },
+  {
     slug: "sss-philhealth-pagibig-deductions-by-salary-2026",
     category: "Payroll Compliance",
     image: "/blog/sss-philhealth-pagibig-deductions-by-salary-2026.png",
